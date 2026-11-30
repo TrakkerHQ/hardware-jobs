@@ -1,291 +1,5 @@
 [
   {
-    "id": 18518730,
-    "company_display": "NVIDIA",
-    "title": "Custom SOC ASIC Engineer - New College Grad 2027",
-    "location": "China, Shanghai",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Custom-SOC-ASIC-Engineer---New-College-Grad-2027_JR2028400-1",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-10-29T13:09:44.452120+00:00",
-    "date_discovered": "2026-10-29T13:12:14.864175+00:00"
-  },
-  {
-    "id": 18518731,
-    "company_display": "NVIDIA",
-    "title": "Chip Level Defect Localization and Failure Analysis Engineer - RDSS Intern",
-    "location": "Taiwan, Hsinchu",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Chip-Level-Defect-Localization-and-Failure-Analysis-Engineer---RDSS-Intern_JR2028296",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-29T13:09:50.675460+00:00",
-    "date_discovered": "2026-10-29T13:12:14.959117+00:00"
-  },
-  {
-    "id": 18518732,
-    "company_display": "NVIDIA",
-    "title": "Server Firmware Developer (RDSS Intern)",
-    "location": "Taiwan, Taipei",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Server-Firmware-Developer--RDSS-Intern-_JR2028570",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-29T13:09:51.294037+00:00",
-    "date_discovered": "2026-10-29T13:12:14.976936+00:00"
-  },
-  {
-    "id": 18518733,
-    "company_display": "NVIDIA",
-    "title": "System Level Product Engineer (RDSS Intern)",
-    "location": "Taiwan, Hsinchu",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/System-Level-Product-Engineer--RDSS-Intern-_JR2024119",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-29T13:09:52.772916+00:00",
-    "date_discovered": "2026-10-29T13:12:14.993621+00:00"
-  },
-  {
-    "id": 18519444,
-    "company_display": "Cisco",
-    "title": "Hardware Engineer I (Full-Time) - United States",
-    "location": "San Jose, California, US; Austin, Texas, US; RTP, North Carolina, USA",
-    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Hardware-Engineer-I--Full-Time----United-States_2024531-1",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-10-29T15:18:42.228027+00:00",
-    "date_discovered": "2026-10-29T15:18:43.762450+00:00"
-  },
-  {
-    "id": 18519695,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern- Integration of a RISC-V CPU into a Cache-Coherent Emulation Platform - Sophia, 6 months",
-    "location": "Bainbridge, Alpes-de-Haute-Provence, France",
-    "url": "https://careers.qualcomm.com/careers/job/446721817760",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-29T16:14:29.252511+00:00"
-  },
-  {
-    "id": 18519696,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern- AI-Driven Power Modeling for Evaluating Power Management Mechanisms in NoC Architectures - Guyancourt, 6 months",
-    "location": "Guyancourt, Yvelines, France",
-    "url": "https://careers.qualcomm.com/careers/job/446721854346",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-29T16:14:29.297228+00:00"
-  },
-  {
-    "id": 18520016,
-    "company_display": "NVIDIA",
-    "title": "Performance Testing Engineering Intern - 2027",
-    "location": "Armenia, Yerevan",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Performance-Testing-Engineering-Intern---2027_JR2028481-1",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-29T17:09:36.910273+00:00",
-    "date_discovered": "2026-10-29T17:12:28.029068+00:00"
-  },
-  {
-    "id": 18520328,
-    "company_display": "Ciena",
-    "title": "Embedded Software Engineer \u2013 Co-op Winter 2027",
-    "location": "Ottawa",
-    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-Software-Engineer---Co-op-Winter-2027_R032005",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-29T17:50:15.241827+00:00",
-    "date_discovered": "2026-10-29T17:50:23.607954+00:00"
-  },
-  {
-    "id": 18520356,
-    "company_display": "Skyworks Solutions",
-    "title": "Research Scientist Intern",
-    "location": "Richardson, TX",
-    "url": "https://careers.skyworksinc.com/job/Richardson-Research-Scientist-Intern-TX-75080/1445070900/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-29T18:13:40.404022+00:00"
-  },
-  {
-    "id": 18520483,
-    "company_display": "Loft Orbital",
-    "title": "Summer 2027 Internship \u2013 Test Engineering",
-    "location": "Golden, CO",
-    "url": "https://jobs.lever.co/loftorbital/be396d08-738d-4f3d-bea4-cbbdc88c3db9",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-29T18:35:18.013306+00:00"
-  },
-  {
-    "id": 18520639,
-    "company_display": "Ciena",
-    "title": "Hardware Characterization Automation Co-op (Winter 2027)",
-    "location": "Ottawa",
-    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Hardware-Characterization-Automation-Co-op--Winter-2027-_R032014",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-29T18:50:52.297117+00:00",
-    "date_discovered": "2026-10-29T18:50:53.402649+00:00"
-  },
-  {
-    "id": 18520667,
-    "company_display": "Skyworks Solutions",
-    "title": "Analog Design Engineering Intern",
-    "location": "San Jose, CA",
-    "url": "https://careers.skyworksinc.com/job/San-Jose-Analog-Design-Engineering-Intern-CA-95134/1445108300/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-29T19:13:45.446605+00:00"
-  },
-  {
-    "id": 18520821,
-    "company_display": "Skyworks Solutions",
-    "title": "Product Engineer Intern",
-    "location": "Chelmsford",
-    "url": "https://careers.skyworksinc.com/job/Chelmsford-Product-Engineer-Intern-MA-01824-2558/1445115200/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-29T19:43:37.562997+00:00"
-  },
-  {
-    "id": 18520822,
-    "company_display": "Hpe",
-    "title": "ASIC Verification Engineering Intern",
-    "location": "Roseville, California, USA",
-    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Roseville-California-United-States-of-America/ASIC-Verification-Engineering-Intern_1214028",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-29T19:37:07.609516+00:00",
-    "date_discovered": "2026-10-29T19:43:42.846570+00:00"
-  },
-  {
-    "id": 18520875,
-    "company_display": "Globalfoundries",
-    "title": "Design Application Engineering Intern (Summer 2027)",
-    "location": "USA - Texas - Austin",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Austin/Design-Application-Engineering-Intern--Summer-2027-_JR-2604225",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-29T19:46:31.962845+00:00",
-    "date_discovered": "2026-10-29T19:46:34.947107+00:00"
-  },
-  {
-    "id": 18520979,
-    "company_display": "Skyworks Solutions",
-    "title": "RFIC Design Intern",
-    "location": "Chelmsford",
-    "url": "https://careers.skyworksinc.com/job/Chelmsford-RFIC-Design-Intern-MA-01824-2558/1445142700/",
-    "skill_level": "intern",
-    "country": null,
-    "updated_at": null,
-    "date_discovered": "2026-10-29T20:13:39.596022+00:00"
-  },
-  {
-    "id": 18521138,
-    "company_display": "IBM",
-    "title": "Entry level Hardware Developer - Austin, TX - 2027",
-    "location": "Austin, USA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=136985",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-29T20:41:41.980485+00:00"
-  },
-  {
-    "id": 18521426,
-    "company_display": "Avnet",
-    "title": "Associate Field Application Engineer - AMD",
-    "location": "Wilmington, Massachusetts, USA",
-    "url": "https://avnet.wd1.myworkdayjobs.com/en-US/External/job/Wilmington-Massachusetts-United-States-of-America/Associate-Field-Application-Engineer---AMD_JR-024871",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-10-29T21:18:23.048045+00:00",
-    "date_discovered": "2026-10-29T21:18:23.928737+00:00"
-  },
-  {
-    "id": 18521516,
-    "company_display": "STMicroelectronics",
-    "title": "Embedded Software Sensor Algorithm Intern",
-    "location": "Santa Clara, USA",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173607734",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-10-29T21:42:44.348450+00:00"
-  },
-  {
-    "id": 18521867,
-    "company_display": "NVIDIA",
-    "title": "VLSI CAD Timing Intern, Applied AI - Summer 2027",
-    "location": "USA, CA, Santa Clara",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-29T22:38:49.728802+00:00",
-    "date_discovered": "2026-10-29T22:42:23.504754+00:00"
-  },
-  {
-    "id": 18521888,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - Softip Engineering Co-Op - Canada (4 months)",
-    "location": "Ottawa, Ontario, Canada",
-    "url": "https://careers.qualcomm.com/careers/job/446721862542",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-29T22:45:02.041322+00:00"
-  },
-  {
-    "id": 18522048,
-    "company_display": "Analog Devices",
-    "title": "Associate Field Applications Engineer (Sales Rotational Program)",
-    "location": "USA, CA, San Diego, Avenue of Science",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Diego-Avenue-of-Science/Associate-Field-Applications-Engineer--Sales-Rotational-Program-_R267389-1",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-10-29T23:15:34.363485+00:00",
-    "date_discovered": "2026-10-29T23:16:05.431415+00:00"
-  },
-  {
-    "id": 18522823,
-    "company_display": "Hp",
-    "title": "College Intern - Electrical Hardware Engineering",
-    "location": "Singapore, South West",
-    "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Electrical-Hardware-Engineering_UNI4952",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-30T01:49:03.340945+00:00",
-    "date_discovered": "2026-10-30T01:49:06.389945+00:00"
-  },
-  {
-    "id": 18523017,
-    "company_display": "Formlabs",
-    "title": "Embedded Software Engineer - Entry Level",
-    "location": "Boston, MA",
-    "url": "https://careers.formlabs.com/job/7909577/apply/?gh_jid=7909577",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-10-30T02:22:03+00:00",
-    "date_discovered": "2026-10-30T02:36:12.339229+00:00"
-  },
-  {
-    "id": 18523031,
-    "company_display": "STMicroelectronics",
-    "title": "Intern, Digital Design Verification",
-    "location": "Singapore",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173603045",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T02:42:10.277162+00:00"
-  },
-  {
     "id": 18523345,
     "company_display": "Intel",
     "title": "Signal Integrity Intern",
@@ -306,17 +20,6 @@
     "country": "international",
     "updated_at": "2026-10-30T08:13:25.607328+00:00",
     "date_discovered": "2026-10-30T08:13:26.103759+00:00"
-  },
-  {
-    "id": 18524254,
-    "company_display": "Honeywell",
-    "title": "Intern Master's - Engineering Program Management (1-year contract) (m/f/d)",
-    "location": "Bucuresti, Romania",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159024",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-30T00:00:00+00:00",
-    "date_discovered": "2026-10-30T10:05:35.413343+00:00"
   },
   {
     "id": 18524548,
@@ -3498,6 +3201,17 @@
     "date_discovered": "2026-11-23T19:43:25.231826+00:00"
   },
   {
+    "id": 18652737,
+    "company_display": "Philips",
+    "title": "Intern \u2013 AI-Agentic Embedded Software Development - Bothell, WA - Summer 2027",
+    "location": "Bothell, Washington, USA",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989/apply?source=Philips_Career_Site",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-23T00:00:00+00:00",
+    "date_discovered": "2026-11-23T19:45:14.930703+00:00"
+  },
+  {
     "id": 18652921,
     "company_display": "Raytheon",
     "title": "Embedded System Engineering Intern",
@@ -3784,17 +3498,6 @@
     "date_discovered": "2026-11-25T00:18:15.547167+00:00"
   },
   {
-    "id": 18663598,
-    "company_display": "Marvell",
-    "title": "Design Verification - Intern",
-    "location": "Yokneam",
-    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Yokneam/Design-Verification---Intern_2604487",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-25T07:12:27.955035+00:00",
-    "date_discovered": "2026-11-25T07:12:28.488964+00:00"
-  },
-  {
     "id": 18663825,
     "company_display": "AMD",
     "title": "2027 Term 2 Internship \u2013 SLT Platform Engineer",
@@ -4037,17 +3740,6 @@
     "date_discovered": "2026-11-26T15:18:25.472871+00:00"
   },
   {
-    "id": 18678224,
-    "company_display": "Honeywell",
-    "title": "Intern Bachelors Embedded Eng",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161642",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-27T00:00:00+00:00",
-    "date_discovered": "2026-11-27T11:05:27.111821+00:00"
-  },
-  {
     "id": 18678737,
     "company_display": "Semtech",
     "title": "Test Engineer Internship (University Placement Year 2027)",
@@ -4079,5 +3771,27 @@
     "country": "international",
     "updated_at": "2026-11-28T01:45:47.782720+00:00",
     "date_discovered": "2026-11-28T01:45:49.742759+00:00"
+  },
+  {
+    "id": 18687774,
+    "company_display": "Honeywell",
+    "title": "Intern Bachelors Hardware Eng (ECE)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161643",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-29T00:00:00+00:00",
+    "date_discovered": "2026-11-29T16:10:25.895580+00:00"
+  },
+  {
+    "id": 18687775,
+    "company_display": "Honeywell",
+    "title": "Intern Bachelors Hardware Eng (ECE)",
+    "location": "Hyderabad, Telangana, India",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161644",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-29T00:00:00+00:00",
+    "date_discovered": "2026-11-29T16:10:25.924853+00:00"
   }
 ]
