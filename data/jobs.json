@@ -1,60 +1,5 @@
 [
   {
-    "id": 18539420,
-    "company_display": "Globalfoundries",
-    "title": "Design Verification Engineer (2027 New College Graduate)",
-    "location": "USA - Texas - Richardson",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/Design-Verification-Engineer--2027-New-College-Graduate-_JR-2604120",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-02T23:15:35.898796+00:00",
-    "date_discovered": "2026-11-02T23:15:41.017076+00:00"
-  },
-  {
-    "id": 18539421,
-    "company_display": "Globalfoundries",
-    "title": "Design Verification Engineer Intern (Summer 2027)",
-    "location": "USA - Texas - Richardson",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/Design-Verification-Engineer-Intern--Summer-2027-_JR-2604024",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T23:15:35.899340+00:00",
-    "date_discovered": "2026-11-02T23:15:41.217743+00:00"
-  },
-  {
-    "id": 18539644,
-    "company_display": "Rocket Lab",
-    "title": "Ground Systems Engineering Intern Summer 2027",
-    "location": "Middle River, MD",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T23:37:42+00:00",
-    "date_discovered": "2026-11-03T00:05:19.599121+00:00"
-  },
-  {
-    "id": 18540090,
-    "company_display": "Micron",
-    "title": "Intern - System Engineer, HBM",
-    "location": "Boise, ID - Main Site",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR113469",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-03T01:37:18.445831+00:00",
-    "date_discovered": "2026-11-03T01:40:39.215881+00:00"
-  },
-  {
-    "id": 18541231,
-    "company_display": "Micron",
-    "title": "New College Grad: Engineer, Edge Systems Architecture",
-    "location": "Boise, ID - Main Site",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/New-College-Grad--Engineer--Edge-Systems-Architecture_JR116433",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-03T07:02:12.198280+00:00",
-    "date_discovered": "2026-11-03T07:05:31.669343+00:00"
-  },
-  {
     "id": 18541969,
     "company_display": "Globalfoundries",
     "title": "Testsite Engineering Student",
@@ -86,17 +31,6 @@
     "country": "international",
     "updated_at": "2026-11-03T12:45:52.910457+00:00",
     "date_discovered": "2026-11-03T12:46:13.887429+00:00"
-  },
-  {
-    "id": 18542729,
-    "company_display": "Honeywell",
-    "title": "Electronics Engineer Intern (m/f/d)",
-    "location": "Leicester, Leicestershire, United Kingdom",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159005",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-03T00:00:00+00:00",
-    "date_discovered": "2026-11-03T14:10:32.554011+00:00"
   },
   {
     "id": 18543020,
@@ -262,17 +196,6 @@
     "country": "international",
     "updated_at": "2026-11-04T12:04:41.338352+00:00",
     "date_discovered": "2026-11-04T12:07:31.551757+00:00"
-  },
-  {
-    "id": 18548752,
-    "company_display": "General Dynamics",
-    "title": "Intern Engineer",
-    "location": "Bloomington, MN, USA",
-    "url": "https://www.gd.com/careers/intern-engineer-bloomington-mn-us-2026-75397-gdms-opportunity",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-03T00:00:00+00:00",
-    "date_discovered": "2026-11-04T12:42:30.390751+00:00"
   },
   {
     "id": 18549600,
@@ -2816,17 +2739,6 @@
     "date_discovered": "2026-11-23T15:17:09.281915+00:00"
   },
   {
-    "id": 18651136,
-    "company_display": "Hp",
-    "title": "Personal Systems Engineering Internship",
-    "location": "Spring, Texas, USA",
-    "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T15:47:11.665627+00:00",
-    "date_discovered": "2026-11-23T15:47:12.696605+00:00"
-  },
-  {
     "id": 18651369,
     "company_display": "Marvell",
     "title": "Analog Design Intern",
@@ -3067,6 +2979,17 @@
     "country": "us",
     "updated_at": "2026-11-25T00:05:11+00:00",
     "date_discovered": "2026-11-25T00:11:31.755873+00:00"
+  },
+  {
+    "id": 18661694,
+    "company_display": "Aerospace-Corporation",
+    "title": "2027 Power and Analog Circuit Engineering Undergrad Intern",
+    "location": "El Segundo, CA",
+    "url": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-25T00:18:14.788346+00:00",
+    "date_discovered": "2026-11-25T00:18:15.547167+00:00"
   },
   {
     "id": 18663825,
@@ -3355,17 +3278,6 @@
     "date_discovered": "2026-11-30T19:14:46.747367+00:00"
   },
   {
-    "id": 18693738,
-    "company_display": "L3Harris",
-    "title": "Intern, Systems Engineer",
-    "location": "Chantilly, VA",
-    "url": "https://careers.l3harris.com/en/job/chantilly/intern-systems-engineer/4832/104005337952",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-30T20:40:34.781976+00:00"
-  },
-  {
     "id": 18693920,
     "company_display": "Lattice-Semiconductor",
     "title": "Intern - Product Engineering",
@@ -3476,17 +3388,6 @@
     "date_discovered": "2026-12-01T05:13:01.779292+00:00"
   },
   {
-    "id": 18696678,
-    "company_display": "Lockheed Martin",
-    "title": "Systems Engineering Internship",
-    "location": "Colorado Springs, CO",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478014485",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T05:16:48.730008+00:00"
-  },
-  {
     "id": 18696710,
     "company_display": "Lockheed Martin",
     "title": "Systems Engineer Intern",
@@ -3496,17 +3397,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-01T05:16:48.855916+00:00"
-  },
-  {
-    "id": 18696723,
-    "company_display": "Lockheed Martin",
-    "title": "Radar Systems Engineer Intern",
-    "location": "Liverpool, NY",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477866666",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T05:16:48.898901+00:00"
   },
   {
     "id": 18696726,
@@ -4378,17 +4268,6 @@
     "date_discovered": "2026-12-03T15:40:01.484951+00:00"
   },
   {
-    "id": 18712857,
-    "company_display": "L3Harris",
-    "title": "Embedded Software Engineering Intern",
-    "location": "Ottawa, Ontario",
-    "url": "https://careers.l3harris.com/en/job/ottawa/embedded-software-engineering-intern/4832/104127671952",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-03T15:40:17.535189+00:00"
-  },
-  {
     "id": 18712909,
     "company_display": "Intel",
     "title": "SOC Design Verification Intern (2026 intern)",
@@ -4464,5 +4343,60 @@
     "country": "us",
     "updated_at": "2026-12-03T00:00:00+00:00",
     "date_discovered": "2026-12-03T20:42:49.933532+00:00"
+  },
+  {
+    "id": 18715366,
+    "company_display": "Draper",
+    "title": "Systems Engineering Intern (Summer 2027)",
+    "location": "Cambridge, MA",
+    "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T22:47:42.601688+00:00",
+    "date_discovered": "2026-12-03T22:47:43.183361+00:00"
+  },
+  {
+    "id": 18715812,
+    "company_display": "Applied Materials",
+    "title": "RF Engineer New College Grad - MS/PhD Degree (Santa Clara, CA)",
+    "location": "Santa Clara, CA",
+    "url": "https://careers.appliedmaterials.com/careers/job/790319880398",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-04T00:17:38.375784+00:00"
+  },
+  {
+    "id": 18717091,
+    "company_display": "NVIDIA",
+    "title": "Mixed Signal Design Engineer (RDSS Intern)",
+    "location": "Taiwan, Hsinchu; Taiwan, Taipei",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2030927-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-04T05:04:44.099061+00:00",
+    "date_discovered": "2026-12-04T05:06:27.132760+00:00"
+  },
+  {
+    "id": 18717737,
+    "company_display": "Danaher",
+    "title": "Intern PLC developer thesis worker",
+    "location": "Uppsala, Sweden",
+    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Uppsala-Sweden/Intern-PLC-developer-thesis-worker_R1321568/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-04T00:00:00+00:00",
+    "date_discovered": "2026-12-04T09:09:43.016554+00:00"
+  },
+  {
+    "id": 18717819,
+    "company_display": "Texas Instruments",
+    "title": "Analog IC Design Engineering Intern m/f/d",
+    "location": "Freising, Bayern, Germany",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020473",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-04T00:00:00+00:00",
+    "date_discovered": "2026-12-04T10:04:57.524813+00:00"
   }
 ]
