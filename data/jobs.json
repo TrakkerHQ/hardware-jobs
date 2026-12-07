@@ -1,181 +1,5 @@
 [
   {
-    "id": 18554432,
-    "company_display": "Revvity",
-    "title": "Intern - Software Developer",
-    "location": "Mumbai",
-    "url": "https://revvity.wd103.myworkdayjobs.com/en-US/External/job/Mumbai/Intern---Software-Developer_JR-045916",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-05T07:13:56.625861+00:00",
-    "date_discovered": "2026-11-05T07:13:57.603885+00:00"
-  },
-  {
-    "id": 18554713,
-    "company_display": "Intel",
-    "title": "Graduate Talent (Firmware Development)",
-    "location": "Malaysia, Penang",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Graduate-Talent--Firmware-Development-_JR0288969",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-05T09:11:05.335942+00:00",
-    "date_discovered": "2026-11-05T09:11:18.026986+00:00"
-  },
-  {
-    "id": 18556421,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - CPU Engineering Internship 2027 - 6 months, Cork",
-    "location": "Cork, Ireland",
-    "url": "https://careers.qualcomm.com/careers/job/446721979476",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T15:44:34.197572+00:00"
-  },
-  {
-    "id": 18556479,
-    "company_display": "Marvell",
-    "title": "Electro-optical Signal Integrity Intern",
-    "location": "CH - Adliswil",
-    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/CH---Adliswil/Electro-optical-Signal-Integrity_2604622",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-05T15:48:25.678374+00:00",
-    "date_discovered": "2026-11-05T15:48:26.441908+00:00"
-  },
-  {
-    "id": 18557163,
-    "company_display": "Lumentum",
-    "title": "Internship - Field Application Engineer",
-    "location": "USA - CA - San Jose (Ridder)",
-    "url": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/USA---CA---San-Jose-Ridder/Internship---Field-Application-Engineer_20261646",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T17:49:49.499967+00:00",
-    "date_discovered": "2026-11-05T17:49:50.465551+00:00"
-  },
-  {
-    "id": 18557264,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - CHERI-Based Prototype for Root of Trust Security - 6 months, Sophia",
-    "location": "Bainbridge, Alpes-de-Haute-Provence, France",
-    "url": "https://careers.qualcomm.com/careers/job/446721986397",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T18:15:08.028894+00:00"
-  },
-  {
-    "id": 18557265,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia",
-    "location": "Bainbridge, Alpes-de-Haute-Provence, France",
-    "url": "https://careers.qualcomm.com/careers/job/446721986592",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T18:15:08.053583+00:00"
-  },
-  {
-    "id": 18557301,
-    "company_display": "Snc",
-    "title": "Firmware Engineer Intern (Summer 2027)",
-    "location": "Sparks, NV",
-    "url": "https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Sparks-NV/Firmware-Engineer-Intern--Summer-2027-_R0031233",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T18:18:20.938067+00:00",
-    "date_discovered": "2026-11-05T18:18:22.618532+00:00"
-  },
-  {
-    "id": 18557483,
-    "company_display": "Amazon",
-    "title": "ASIC Formal Verification Engineer I, Annapurna Labs",
-    "location": "Austin, Texas, USA",
-    "url": "https://www.amazon.jobs/en/jobs/10597433/asic-formal-verification-engineer-i-annapurna-labs",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T18:48:42.238989+00:00"
-  },
-  {
-    "id": 18557674,
-    "company_display": "BAE Systems",
-    "title": "ECAD Designer Internship (Winter/Spring 2027)",
-    "location": "Cedar Rapids, Iowa, USA",
-    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=306355",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T19:02:11.337000+00:00",
-    "date_discovered": "2026-11-05T19:21:14.740878+00:00"
-  },
-  {
-    "id": 18557675,
-    "company_display": "BAE Systems",
-    "title": "MCAD Designer Internship (Winter/Spring 2027)",
-    "location": "Cedar Rapids, Iowa, USA",
-    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=306487",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T19:02:11.337000+00:00",
-    "date_discovered": "2026-11-05T19:21:14.932766+00:00"
-  },
-  {
-    "id": 18557734,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - Telemetry Firmware, Driver and Tools Developer Internship - Canada (16 months)",
-    "location": "Markham, Ontario, Canada",
-    "url": "https://careers.qualcomm.com/careers/job/446721989047",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T19:45:02.496113+00:00"
-  },
-  {
-    "id": 18558423,
-    "company_display": "Asm-International",
-    "title": "Graduate Field Service Engineer",
-    "location": "Ireland > Lucan, Co. Dublin",
-    "url": "https://www.asm.com/open-vacancies/?gh_jid=4763424101",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-05T21:18:42+00:00",
-    "date_discovered": "2026-11-05T21:36:48.993454+00:00"
-  },
-  {
-    "id": 18559245,
-    "company_display": "Zoox",
-    "title": "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T00:05:32.666003+00:00"
-  },
-  {
-    "id": 18559246,
-    "company_display": "Zoox",
-    "title": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T00:05:32.686510+00:00"
-  },
-  {
-    "id": 18559249,
-    "company_display": "Zoox",
-    "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T00:05:32.712843+00:00"
-  },
-  {
     "id": 18561621,
     "company_display": "Amazon",
     "title": "Cloud Hardware Dev Engineer Intern",
@@ -231,17 +55,6 @@
     "date_discovered": "2026-11-06T15:15:37.631189+00:00"
   },
   {
-    "id": 18563461,
-    "company_display": "Danaher",
-    "title": "Firmware Engineer Co-op",
-    "location": "Indianapolis, Indiana, USA",
-    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-06T00:00:00+00:00",
-    "date_discovered": "2026-11-06T16:46:17.437460+00:00"
-  },
-  {
     "id": 18564004,
     "company_display": "Qualcomm",
     "title": "FY27 Intern - RF/Analog Verification Engineering Internship - Canada (4 or 16 months)",
@@ -273,17 +86,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-11-06T19:45:01.667409+00:00"
-  },
-  {
-    "id": 18565486,
-    "company_display": "Cisco",
-    "title": "ASIC DFT Engineer I (Full Time) - United States",
-    "location": "San Jose, California, USA",
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/ASIC-DFT-Engineer-I--Full-Time----United-States_2030926/apply",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-06T00:00:00+00:00",
-    "date_discovered": "2026-11-06T22:44:23.591332+00:00"
   },
   {
     "id": 18570898,
@@ -4189,5 +3991,49 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-05T00:16:54.955162+00:00"
+  },
+  {
+    "id": 18726417,
+    "company_display": "Arm",
+    "title": "Graduate GPU Hardware Verification Engineer",
+    "location": "Lund, Sweden",
+    "url": "https://careers.arm.com/job/lund/graduate-gpu-hardware-verification-engineer/33099/104249342384",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-06T11:38:28.681276+00:00"
+  },
+  {
+    "id": 18726966,
+    "company_display": "Cadence Design Systems",
+    "title": "Intern Design Engineering",
+    "location": "Nanjing",
+    "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-06T16:15:47.942704+00:00",
+    "date_discovered": "2026-12-06T16:15:52.605639+00:00"
+  },
+  {
+    "id": 18726968,
+    "company_display": "Cadence Design Systems",
+    "title": "Intern Physical Design Engineer",
+    "location": "Nanjing",
+    "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57432",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-06T16:15:47.943221+00:00",
+    "date_discovered": "2026-12-06T16:15:52.630763+00:00"
+  },
+  {
+    "id": 18728054,
+    "company_display": "Globalfoundries",
+    "title": "Systems Engineer (2027 New College Graduate)",
+    "location": "USA - Texas - Richardson",
+    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-07T02:44:07.230880+00:00",
+    "date_discovered": "2026-12-07T02:44:26.981042+00:00"
   }
 ]
