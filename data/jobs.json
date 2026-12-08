@@ -1,93 +1,5 @@
 [
   {
-    "id": 18561621,
-    "company_display": "Amazon",
-    "title": "Cloud Hardware Dev Engineer Intern",
-    "location": "Hsinchu City, TWN",
-    "url": "https://www.amazon.jobs/en/jobs/10598506/cloud-hardware-dev-engineer-intern",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T10:14:28.978129+00:00"
-  },
-  {
-    "id": 18561622,
-    "company_display": "Amazon",
-    "title": "Cloud Hardware Dev Engineer Intern",
-    "location": "Taipei City, TWN",
-    "url": "https://www.amazon.jobs/en/jobs/10598501/cloud-hardware-dev-engineer-intern",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T10:14:29.000658+00:00"
-  },
-  {
-    "id": 18561663,
-    "company_display": "NVIDIA",
-    "title": "System Software Intern, Embedded Power Management - 2027",
-    "location": "Taiwan, Taipei",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Intern--Embedded-Power-Management---2027_JR2029153",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-06T11:04:41.339175+00:00",
-    "date_discovered": "2026-11-06T11:06:51.700362+00:00"
-  },
-  {
-    "id": 18562864,
-    "company_display": "NVIDIA",
-    "title": "Circuit Validation Engineer - New College Graduate 2027",
-    "location": "China, Shanghai",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Circuit-Validation-Engineer---New-College-Graduate-2027_JR2029067",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-06T15:09:28.254447+00:00",
-    "date_discovered": "2026-11-06T15:11:42.682205+00:00"
-  },
-  {
-    "id": 18562940,
-    "company_display": "Intel",
-    "title": "Software Design Engineer Intern for Physical Design (m/f/d)",
-    "location": "Germany, Munich",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Software-Design-Engineer-Intern-for-Physical-Design--m-f-d-_JR0288937",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-06T15:15:12.100210+00:00",
-    "date_discovered": "2026-11-06T15:15:37.631189+00:00"
-  },
-  {
-    "id": 18564004,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - RF/Analog Verification Engineering Internship - Canada (4 or 16 months)",
-    "location": "Markham, Ontario, Canada",
-    "url": "https://careers.qualcomm.com/careers/job/446722001120",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T18:14:47.638597+00:00"
-  },
-  {
-    "id": 18564221,
-    "company_display": "Analog Devices",
-    "title": "Design Evaluation Engineering Intern",
-    "location": "USA, CA, San Jose, Rio Robles",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Design-Evaluation-Engineering-Intern_R267479",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-06T18:46:56.018105+00:00",
-    "date_discovered": "2026-11-06T18:47:05.701119+00:00"
-  },
-  {
-    "id": 18564527,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - Digital Design Engineering Intern - Canada (16 months)",
-    "location": "Toronto, Ontario, Canada",
-    "url": "https://careers.qualcomm.com/careers/job/446722005254",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T19:45:01.667409+00:00"
-  },
-  {
     "id": 18570898,
     "company_display": "Analog Devices",
     "title": "Associate Test Engineer - Product Development",
@@ -2464,39 +2376,6 @@
     "date_discovered": "2026-11-25T00:18:15.547167+00:00"
   },
   {
-    "id": 18663825,
-    "company_display": "AMD",
-    "title": "2027 Term 2 Internship \u2013 SLT Platform Engineer",
-    "location": "Singapore",
-    "url": "https://globalcampus-amd.icims.com/jobs/103673/login",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-25T08:50:00+00:00",
-    "date_discovered": "2026-11-25T09:00:32.093702+00:00"
-  },
-  {
-    "id": 18663827,
-    "company_display": "AMD",
-    "title": "2027 Term 2 Internship \u2013 Wafer Sort/Final Test Thermal Mechanical hardware development Engineer",
-    "location": "Singapore",
-    "url": "https://globalcampus-amd.icims.com/jobs/103678/login",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-25T08:56:00+00:00",
-    "date_discovered": "2026-11-25T09:00:32.117161+00:00"
-  },
-  {
-    "id": 18664011,
-    "company_display": "AMD",
-    "title": "2027 Term 2 Internship \u2013 Device Analysis of Advanced technology node Microprocessors",
-    "location": "Singapore",
-    "url": "https://globalcampus-amd.icims.com/jobs/103684/login",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-25T09:16:00+00:00",
-    "date_discovered": "2026-11-25T10:00:30.304166+00:00"
-  },
-  {
     "id": 18664012,
     "company_display": "AMD",
     "title": "2027 Term 2 Internship - IC Design Exploration",
@@ -2682,17 +2561,6 @@
     "country": "international",
     "updated_at": "2026-11-27T12:48:44.704938+00:00",
     "date_discovered": "2026-11-27T12:48:45.218711+00:00"
-  },
-  {
-    "id": 18687775,
-    "company_display": "Honeywell",
-    "title": "Intern Bachelors Hardware Eng (ECE)",
-    "location": "Hyderabad, Telangana, India",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161644",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-29T00:00:00+00:00",
-    "date_discovered": "2026-11-29T16:10:25.924853+00:00"
   },
   {
     "id": 18689230,
@@ -2902,17 +2770,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-01T05:16:48.951073+00:00"
-  },
-  {
-    "id": 18696742,
-    "company_display": "Lockheed Martin",
-    "title": "sUAS/Drone Software Engineer - Intern",
-    "location": "San Luis Obispo, CA",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477386288",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T05:16:48.969277+00:00"
   },
   {
     "id": 18696748,
@@ -3234,17 +3091,6 @@
     "date_discovered": "2026-12-01T07:13:39.932794+00:00"
   },
   {
-    "id": 18697482,
-    "company_display": "Analog Devices",
-    "title": "Associate Engineer, Product Engineering (Mfg.)",
-    "location": "Philippines, Cavite (jp)",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Associate-Engineer--Product-Engineering--Mfg-_R269696",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-12-01T08:10:03.706381+00:00",
-    "date_discovered": "2026-12-01T08:10:11.652234+00:00"
-  },
-  {
     "id": 18697579,
     "company_display": "Amazon",
     "title": "Data Center Operations Tech Intern",
@@ -3498,17 +3344,6 @@
     "date_discovered": "2026-12-02T07:07:34.520527+00:00"
   },
   {
-    "id": 18704561,
-    "company_display": "Rockwell Automation",
-    "title": "Associate Firmware Engineer",
-    "location": "Singapore",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Singapore-Singapore/Senior-Firmware-System-Engineer_R26-7698",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-12-02T08:11:34.947490+00:00",
-    "date_discovered": "2026-12-02T08:11:36.647088+00:00"
-  },
-  {
     "id": 18704958,
     "company_display": "Synopsys",
     "title": "Analog/Mixed-Signal Design Apprenticeship",
@@ -3562,28 +3397,6 @@
     "country": "international",
     "updated_at": "2026-12-02T17:15:01.422392+00:00",
     "date_discovered": "2026-12-02T17:15:20.901537+00:00"
-  },
-  {
-    "id": 18706873,
-    "company_display": "Intel",
-    "title": "GPU Design Integration Student Worker",
-    "location": "Costa Rica, San Jose",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/GPU-Design-Integration-Student-Worker_JR0289487",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-02T17:15:01.524706+00:00",
-    "date_discovered": "2026-12-02T17:15:20.934525+00:00"
-  },
-  {
-    "id": 18706874,
-    "company_display": "Intel",
-    "title": "GPU Pre SIlicon Performance Validation Student Worker",
-    "location": "Costa Rica, San Jose",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/GPU-Pre-SIlicon-Performance-Validation-Student-Worker_JR0289480",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-02T17:15:01.613929+00:00",
-    "date_discovered": "2026-12-02T17:15:20.943158+00:00"
   },
   {
     "id": 18706972,
@@ -3894,17 +3707,6 @@
     "date_discovered": "2026-12-04T17:46:32.941558+00:00"
   },
   {
-    "id": 18720436,
-    "company_display": "Teradyne",
-    "title": "Analog Circuit Design Intern, Summer 2027 (Teradyne, Agoura Hills, CA)",
-    "location": "Agoura Hills, CA",
-    "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Analog-Circuit-Design-Intern%2C-Summer-2027-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1456052100/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-04T19:12:56.021190+00:00"
-  },
-  {
     "id": 18720437,
     "company_display": "Teradyne",
     "title": "Mixed-Signal and Analog Circuit Design Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)",
@@ -4035,5 +3837,225 @@
     "country": "us",
     "updated_at": "2026-12-07T02:44:07.230880+00:00",
     "date_discovered": "2026-12-07T02:44:26.981042+00:00"
+  },
+  {
+    "id": 18728202,
+    "company_display": "Raytheon",
+    "title": "Control & Diagnostics Systems (CDS) Engineer I - Onsite",
+    "location": "US-FL-JUPITER-ADR ~ 17900 Beeline Hwy ~ ADR BLDG",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-FL-JUPITER-ADR--17900-Beeline-Hwy--ADR-BLDG/Control---Diagnostics-Systems--CDS--Engineer-I---Onsite_01884811",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-07T04:02:44.726751+00:00",
+    "date_discovered": "2026-12-07T04:06:54.410544+00:00"
+  },
+  {
+    "id": 18728640,
+    "company_display": "Ericsson",
+    "title": "New Grad-Power Amplifier Developer-BJ",
+    "location": "Beijing, China",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777166782",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T06:14:06.738303+00:00"
+  },
+  {
+    "id": 18729343,
+    "company_display": "Micron",
+    "title": "Intern - CETL HBM System/Product Engineer",
+    "location": "Fab 10A, Singapore",
+    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10A-Singapore/Intern---CETL-HBM-System-Product-Engineer_JR112538",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-07T11:01:57.287922+00:00",
+    "date_discovered": "2026-12-07T11:06:06.022562+00:00"
+  },
+  {
+    "id": 18729927,
+    "company_display": "Analog Devices",
+    "title": "Associate Engineer, Product Engineering (Mfg.)",
+    "location": "Philippines, Cavite (jp)",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-jp/Associate-Engineer--Product-Engineering--Mfg-_R269638",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-07T13:15:25.225380+00:00",
+    "date_discovered": "2026-12-07T13:15:26.369115+00:00"
+  },
+  {
+    "id": 18730185,
+    "company_display": "Amazon",
+    "title": "Apprentice as ICT-Fachmann/-frau EFZ at AWS Data Center Operations - 2027",
+    "location": "Zurich, CHE",
+    "url": "https://www.amazon.jobs/en/jobs/10621882/apprentice-as-ict-fachmann-frau-efz-at-aws-data-center-operations-2027",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T13:49:04.218127+00:00"
+  },
+  {
+    "id": 18730527,
+    "company_display": "GE Vernova",
+    "title": "Power Conversion and Storage Engineering Intern - Summer 2027-1",
+    "location": "Findlay Township",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Findlay-Township/Power-Conversion-and-Storage-Engineering-Intern---Summer-2027-1_R5061100",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T15:06:43.499681+00:00",
+    "date_discovered": "2026-12-07T15:10:33.281306+00:00"
+  },
+  {
+    "id": 18730845,
+    "company_display": "Analog Devices",
+    "title": "Test Engineering Intern",
+    "location": "USA, CA, San Jose, Rio Robles",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T15:47:18.287827+00:00",
+    "date_discovered": "2026-12-07T15:47:19.286243+00:00"
+  },
+  {
+    "id": 18731064,
+    "company_display": "Lockheed Martin",
+    "title": "Hardware Engineering Intern",
+    "location": "Uniondale, NY",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478354125",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T16:20:24.216058+00:00"
+  },
+  {
+    "id": 18731433,
+    "company_display": "L3Harris",
+    "title": "Associate, Integration & Test Engineering",
+    "location": "Wilmington, MA",
+    "url": "https://careers.l3harris.com/en/job/wilmington/associate-integration-and-test-engineering/4832/104301352704",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T17:41:04.785407+00:00"
+  },
+  {
+    "id": 18731598,
+    "company_display": "Marvell",
+    "title": "RTL Design Intern, BS - Summer 2027",
+    "location": "Santa Clara, CA",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T17:47:54.207269+00:00",
+    "date_discovered": "2026-12-07T17:47:55.264377+00:00"
+  },
+  {
+    "id": 18731731,
+    "company_display": "Skyworks Solutions",
+    "title": "Product Engineering Summer/Fall Co-Op (Jun-Dec 2027)",
+    "location": "Newbury, CA",
+    "url": "https://careers.skyworksinc.com/job/Newbury-Park-Product-Engineering-SummerFall-Co-Op-%28Jun-Dec-2027%29-CA-91320/1456457100/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T18:13:23.260520+00:00"
+  },
+  {
+    "id": 18731732,
+    "company_display": "Skyworks Solutions",
+    "title": "Engineering Winter/Spring Co-Op (Jan - June '27)",
+    "location": "Newbury, CA",
+    "url": "https://careers.skyworksinc.com/job/Newbury-Park-Engineering-WinterSpring-Co-Op-%28Jan-June-'27%29-CA-91320/1456452000/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T18:13:23.304428+00:00"
+  },
+  {
+    "id": 18731845,
+    "company_display": "BAE Systems",
+    "title": "Entry Level FPGA Design Engineer",
+    "location": "Nashua, New Hampshire, USA",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=307622",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-07T18:04:45.673000+00:00",
+    "date_discovered": "2026-12-07T18:19:30.689019+00:00"
+  },
+  {
+    "id": 18731906,
+    "company_display": "Skyworks Solutions",
+    "title": "Test Engineering Summer/Fall Co-Op (June - Dec '27)",
+    "location": "Irvine, CA",
+    "url": "https://careers.skyworksinc.com/job/Irvine-Test-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1456478500/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T18:43:10.119099+00:00"
+  },
+  {
+    "id": 18732336,
+    "company_display": "Zebra",
+    "title": "2027 Summer Internship (US) - Machine Vision Application Engineer",
+    "location": "USA - Holtsville, New York",
+    "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/USA---Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Machine-Vision-Application-Engineer_JR103661",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T19:48:15.922377+00:00",
+    "date_discovered": "2026-12-07T19:48:17.148788+00:00"
+  },
+  {
+    "id": 18732337,
+    "company_display": "Zebra",
+    "title": "2027 Summer Internship (US) - Firmware / Software Engineer",
+    "location": "Lincolnshire, Illinois",
+    "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T19:48:15.923108+00:00",
+    "date_discovered": "2026-12-07T19:48:17.157018+00:00"
+  },
+  {
+    "id": 18732723,
+    "company_display": "Lockheed Martin",
+    "title": "Flight Control Hardware - Intern",
+    "location": "Fort Worth, TX",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478359868",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T20:51:20.398976+00:00"
+  },
+  {
+    "id": 18732726,
+    "company_display": "Synopsys",
+    "title": "Summer 2027: R&D Intern - AI-Driven FPGA",
+    "location": "Sunnyvale",
+    "url": "https://synopsys.avature.net/careers/JobDetail/Summer-2027-R-D-Intern-AI-Driven-FPGA-20005/20005?businessTitle=Summer+2027%3A+R%26D+Intern+-+AI-Driven+FPGA",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T21:09:52.707795+00:00"
+  },
+  {
+    "id": 18732814,
+    "company_display": "Ralliant",
+    "title": "Hardware Engineering Intern (Summer 2027)",
+    "location": "Beaverton, OR, USA",
+    "url": "https://ralliant.eightfold.ai/careers/job/1133916713201",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T21:18:25.185686+00:00"
+  },
+  {
+    "id": 18732935,
+    "company_display": "Analog Devices",
+    "title": "PCB Design Co-Op (Jan-June)",
+    "location": "USA, MA, Chelmsford, Elizabeth",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T21:45:25.100777+00:00",
+    "date_discovered": "2026-12-07T21:45:33.167570+00:00"
   }
 ]
