@@ -2343,17 +2343,6 @@
     "date_discovered": "2026-11-24T23:06:25.231490+00:00"
   },
   {
-    "id": 18661195,
-    "company_display": "Shield AI",
-    "title": "June 2027 Co-op - Mission Systems Engineering - 5813",
-    "location": "Dallas, TX, USA",
-    "url": "https://jobs.ashbyhq.com/shield/7378153f-32ca-426c-a157-8069d5b284c8",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-06T22:10:48.883000+00:00",
-    "date_discovered": "2026-11-24T23:07:45.537048+00:00"
-  },
-  {
     "id": 18661556,
     "company_display": "Meta",
     "title": "ASIC Engineer, Performance Architecture and Modeling (University Grad)",
@@ -2783,17 +2772,6 @@
     "date_discovered": "2026-12-01T05:16:48.993570+00:00"
   },
   {
-    "id": 18696759,
-    "company_display": "Lockheed Martin",
-    "title": "Post Grad Student - Technical Intern",
-    "location": "Littleton, CO",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478059368",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T05:16:49.043181+00:00"
-  },
-  {
     "id": 18696960,
     "company_display": "Infineon",
     "title": "Intern- Analog Design",
@@ -3001,17 +2979,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-01T06:14:49.405944+00:00"
-  },
-  {
-    "id": 18697166,
-    "company_display": "Ericsson",
-    "title": "Entry Level: Test & Systems Engineer - ISAC Over-the-Air Testing & Field Systems",
-    "location": "Lund, Sk\u00e5ne, Sweden",
-    "url": "https://ericsson.eightfold.ai/careers/job/563121777619249",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T06:14:49.447844+00:00"
   },
   {
     "id": 18697181,
@@ -3399,6 +3366,28 @@
     "date_discovered": "2026-12-02T17:15:20.901537+00:00"
   },
   {
+    "id": 18706873,
+    "company_display": "Intel",
+    "title": "GPU Design Integration Student Worker",
+    "location": "Costa Rica, San Jose",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/GPU-Design-Integration-Student-Worker_JR0289487",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-02T17:15:01.524706+00:00",
+    "date_discovered": "2026-12-02T17:15:20.934525+00:00"
+  },
+  {
+    "id": 18706874,
+    "company_display": "Intel",
+    "title": "GPU Pre SIlicon Performance Validation Student Worker",
+    "location": "Costa Rica, San Jose",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Costa-Rica-San-Jose/GPU-Pre-SIlicon-Performance-Validation-Student-Worker_JR0289480",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-02T17:15:01.613929+00:00",
+    "date_discovered": "2026-12-02T17:15:20.943158+00:00"
+  },
+  {
     "id": 18706972,
     "company_display": "Synopsys",
     "title": "Summer 2027: R&D Engineer Intern - FPGA Logic Synthesis",
@@ -3683,17 +3672,6 @@
     "country": "international",
     "updated_at": "2026-12-04T16:46:43.241654+00:00",
     "date_discovered": "2026-12-04T16:46:46.768590+00:00"
-  },
-  {
-    "id": 18719633,
-    "company_display": "Ambiq",
-    "title": "Verification Engineer Summer Intern",
-    "location": "Austin, Texas, USA",
-    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-04T16:52:03+00:00",
-    "date_discovered": "2026-12-04T17:06:24.043837+00:00"
   },
   {
     "id": 18719918,
@@ -4057,5 +4035,82 @@
     "country": "us",
     "updated_at": "2026-12-07T21:45:25.100777+00:00",
     "date_discovered": "2026-12-07T21:45:33.167570+00:00"
+  },
+  {
+    "id": 18736550,
+    "company_display": "Skyworks Solutions",
+    "title": "Wireless Audio & Gaming Systems Performance Summer Intern (May - Aug '27)",
+    "location": "Hillsboro, OR",
+    "url": "https://careers.skyworksinc.com/job/Hillsboro-Wireless-Audio-&-Gaming-Systems-Performance-Summer-Intern-%28May-Aug-'27%29-OR-97006/1456716700/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-08T13:43:26.801264+00:00"
+  },
+  {
+    "id": 18736663,
+    "company_display": "Amazon",
+    "title": "Hardware Development Intern, RIVR",
+    "location": "Zurich, CHE",
+    "url": "https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-08T13:49:34.799578+00:00"
+  },
+  {
+    "id": 18737840,
+    "company_display": "Medtronic",
+    "title": "Design Assurance Engineer I - PVH 12 Month FTC",
+    "location": "Galway, County Galway, Ireland",
+    "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Galway-County-Galway-Ireland/Design-Assurance-Engineer-I---PVH-12-Month-FTC_R82610-1",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-08T17:16:31.082040+00:00",
+    "date_discovered": "2026-12-08T17:16:58.518628+00:00"
+  },
+  {
+    "id": 18738129,
+    "company_display": "STMicroelectronics",
+    "title": "Internship (6-7 month) \u2013 Hardware deployment, verification & security of ML/AI models",
+    "location": "Edinburgh, United Kingdom",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173843234",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-08T18:12:51.111897+00:00"
+  },
+  {
+    "id": 18739496,
+    "company_display": "Ambiq",
+    "title": "Physical Design Summer Intern",
+    "location": "Austin, Texas, USA",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-08T21:53:24+00:00",
+    "date_discovered": "2026-12-08T22:06:27.064318+00:00"
+  },
+  {
+    "id": 18739810,
+    "company_display": "Planet Labs",
+    "title": "Intern, Spacecraft Systems Engineer",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458771",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-08T22:53:20+00:00",
+    "date_discovered": "2026-12-08T23:06:18.080690+00:00"
+  },
+  {
+    "id": 18741281,
+    "company_display": "Apple",
+    "title": "Battery Product Design Engineer - Intern",
+    "location": "China",
+    "url": "https://jobs.apple.com/en-us/details/200698383/battery-product-design-engineer-intern?team=HRDWR",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-09T04:11:52.860000+00:00",
+    "date_discovered": "2026-12-09T05:02:30.677988+00:00"
   }
 ]
