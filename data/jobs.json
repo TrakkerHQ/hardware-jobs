@@ -1,115 +1,5 @@
 [
   {
-    "id": 18586886,
-    "company_display": "Arm",
-    "title": "GPU Hardware Intern",
-    "location": "Lund, Sweden",
-    "url": "https://careers.arm.com/job/lund/gpu-hardware-intern/33099/103158328096",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-11T13:38:39.950836+00:00"
-  },
-  {
-    "id": 18587549,
-    "company_display": "Skyworks Solutions",
-    "title": "Si Mixed Signal/Digital Design Intern",
-    "location": "Apopka, FL",
-    "url": "https://careers.skyworksinc.com/job/Apopka-Si-Mixed-SignalDigital-Design-Intern-FL-32703/1444149700/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-11T15:43:42.874717+00:00"
-  },
-  {
-    "id": 18588275,
-    "company_display": "Ciena",
-    "title": "Layout Design Co-op (Winter 2027)",
-    "location": "Ottawa",
-    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-11T17:49:23.169395+00:00",
-    "date_discovered": "2026-11-11T17:49:23.678344+00:00"
-  },
-  {
-    "id": 18588736,
-    "company_display": "Ciena",
-    "title": "Embedded Software Engineer - New Grad",
-    "location": "Ottawa",
-    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-11T19:19:53.841318+00:00",
-    "date_discovered": "2026-11-11T19:19:56.799968+00:00"
-  },
-  {
-    "id": 18589898,
-    "company_display": "STMicroelectronics",
-    "title": "Embedded Software Development Intern \u2013 Audio DSP Platform",
-    "location": "Cornaredo, Italy",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-11T23:12:37.214755+00:00"
-  },
-  {
-    "id": 18590105,
-    "company_display": "Globalfoundries",
-    "title": "Silicon Photonics Technology Development & Integration Engineer (2027 New College Graduate)",
-    "location": "USA - New York - Malta",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---New-York---Malta/Silicon-Photonics-Technology-Development---Integration-Engineer--2027-New-College-Graduate-_JR-2604303",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-11T23:45:02.855879+00:00",
-    "date_discovered": "2026-11-11T23:45:04.861723+00:00"
-  },
-  {
-    "id": 18590205,
-    "company_display": "Genentech",
-    "title": "2027 Summer Intern - Systems & Hardware Development",
-    "location": "Tucson",
-    "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-12T00:12:48.620339+00:00",
-    "date_discovered": "2026-11-12T00:13:20.061725+00:00"
-  },
-  {
-    "id": 18590459,
-    "company_display": "SK hynix",
-    "title": "Embedded Software Engineer Intern",
-    "location": "San Jose",
-    "url": "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4504499009",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-12T00:52:01+00:00",
-    "date_discovered": "2026-11-12T01:06:42.809114+00:00"
-  },
-  {
-    "id": 18591262,
-    "company_display": "Apple",
-    "title": "Internship - Framebuffer Driver Engineer",
-    "location": "United Kingdom",
-    "url": "https://jobs.apple.com/en-us/details/200694489/internship-framebuffer-driver-engineer?team=STDNT",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-12T03:26:35.229000+00:00",
-    "date_discovered": "2026-11-12T03:38:01.751274+00:00"
-  },
-  {
-    "id": 18592926,
-    "company_display": "Honeywell",
-    "title": "Intern Bachelors Hardware Eng",
-    "location": "Hyderabad, Telangana, India",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161548",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-12T00:00:00+00:00",
-    "date_discovered": "2026-11-12T12:40:30.783913+00:00"
-  },
-  {
     "id": 18593872,
     "company_display": "Raytheon",
     "title": "Digital Design Engineer I - onsite",
@@ -163,17 +53,6 @@
     "country": "international",
     "updated_at": "2026-11-12T15:20:55.709882+00:00",
     "date_discovered": "2026-11-12T15:20:56.062179+00:00"
-  },
-  {
-    "id": 18594225,
-    "company_display": "Texas Instruments",
-    "title": "Analog Design Rotation Program",
-    "location": "Oulu, Finland",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020203",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-12T00:00:00+00:00",
-    "date_discovered": "2026-11-12T16:10:39.731415+00:00"
   },
   {
     "id": 18594315,
@@ -3311,17 +3190,6 @@
     "date_discovered": "2026-12-07T18:13:23.260520+00:00"
   },
   {
-    "id": 18731845,
-    "company_display": "BAE Systems",
-    "title": "Entry Level FPGA Design Engineer",
-    "location": "Nashua, New Hampshire, USA",
-    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=307622",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-12-07T18:04:45.673000+00:00",
-    "date_discovered": "2026-12-07T18:19:30.689019+00:00"
-  },
-  {
     "id": 18731906,
     "company_display": "Skyworks Solutions",
     "title": "Test Engineering Summer/Fall Co-Op (June - Dec '27)",
@@ -4013,5 +3881,16 @@
     "country": "us",
     "updated_at": "2026-12-11T23:31:45.463000+00:00",
     "date_discovered": "2026-12-11T23:37:55.419704+00:00"
+  },
+  {
+    "id": 18763336,
+    "company_display": "Western Digital",
+    "title": "Research Intern, Hardware Development Engineering (Studying Master's Degree)",
+    "location": "Phra Nakhon Si Ayutthaya, BangPa-in",
+    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000166809988-research-intern-hardware-development-engineering-studying-master-s-degree",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-13T01:22:36.687000+00:00",
+    "date_discovered": "2026-12-13T02:36:25.574888+00:00"
   }
 ]
