@@ -1,137 +1,5 @@
 [
   {
-    "id": 18593872,
-    "company_display": "Raytheon",
-    "title": "Digital Design Engineer I - onsite",
-    "location": "US-AZ-TUCSON-M02 ~ 1151 E Hermans Rd ~ BLDG M02",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Digital-Design-Engineer-I---onsite_01888918",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-12T15:09:08.783999+00:00",
-    "date_discovered": "2026-11-12T15:12:13.904677+00:00"
-  },
-  {
-    "id": 18593954,
-    "company_display": "Analog Devices",
-    "title": "Mixed Signal Design Engineer Intern",
-    "location": "Italy, Bari",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Italy-Bari/Mixed-Signal-Design-Engineer-Intern_R268177",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-12T15:16:38.250984+00:00",
-    "date_discovered": "2026-11-12T15:16:39.524825+00:00"
-  },
-  {
-    "id": 18593955,
-    "company_display": "Analog Devices",
-    "title": "Analog Design Engineering Intern",
-    "location": "Canada, Ottawa",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Canada-Ottawa/Analog-Design-Engineering-Intern_R267446",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-12T15:16:38.251210+00:00",
-    "date_discovered": "2026-11-12T15:16:39.540927+00:00"
-  },
-  {
-    "id": 18593980,
-    "company_display": "Entegris",
-    "title": "Product Design R&D Intern - Summer 2027",
-    "location": "Colorado Springs, CO",
-    "url": "https://entegris.wd1.myworkdayjobs.com/en-US/EntegrisCareers/job/Colorado-Springs-CO/Product-Design-R-D-Intern---Summer-2027_REQ-15877",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-12T15:18:25.889565+00:00",
-    "date_discovered": "2026-11-12T15:18:26.945644+00:00"
-  },
-  {
-    "id": 18594029,
-    "company_display": "Silicon-Labs",
-    "title": "RF Validation Engineering Internship",
-    "location": "Rennes",
-    "url": "https://silabs.wd1.myworkdayjobs.com/en-US/SiliconLabsCareers/job/Rennes/RF-Validation-Engineering-Internship_21193-1",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-12T15:20:55.709882+00:00",
-    "date_discovered": "2026-11-12T15:20:56.062179+00:00"
-  },
-  {
-    "id": 18594315,
-    "company_display": "Analog Devices",
-    "title": "Embedded Software Engineering Intern",
-    "location": "Turkey, Istanbul, Bilisim Vadisi",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Turkey-Istanbul-Bilisim-Vadisi/Embedded-Software-Engineering-Intern_R267002",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-12T16:17:07.365925+00:00",
-    "date_discovered": "2026-11-12T16:17:17.340669+00:00"
-  },
-  {
-    "id": 18594640,
-    "company_display": "Keysight",
-    "title": "RF Engineer Intern - Quantum",
-    "location": "Santa Rosa, California",
-    "url": "https://careers-keysight.icims.com/jobs/55098/login",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-12T16:56:00+00:00",
-    "date_discovered": "2026-11-12T17:16:03.953398+00:00"
-  },
-  {
-    "id": 18594733,
-    "company_display": "Zoox",
-    "title": "Contract Student Worker \u2013 Firmware Engineer (FW Core System Services)",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-12T17:35:28.482245+00:00"
-  },
-  {
-    "id": 18594926,
-    "company_display": "SpaceX",
-    "title": "New Graduate Engineer, Aerospace Software (Starfall)",
-    "location": "Hawthorne, CA",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-12T17:56:08+00:00",
-    "date_discovered": "2026-11-12T18:07:34.625350+00:00"
-  },
-  {
-    "id": 18596037,
-    "company_display": "Apple",
-    "title": "MSc Hardware Engineering Student",
-    "location": "Israel",
-    "url": "https://jobs.apple.com/en-us/details/200694237/msc-hardware-engineering-student?team=HRDWR",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-12T20:16:25.965000+00:00",
-    "date_discovered": "2026-11-12T21:07:22.200018+00:00"
-  },
-  {
-    "id": 18596509,
-    "company_display": "Chargepoint",
-    "title": "Power Electronics Engineer Intern",
-    "location": "US-CA-Campbell-254",
-    "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8928792002",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-12T22:22:36+00:00",
-    "date_discovered": "2026-11-12T22:35:30.191152+00:00"
-  },
-  {
-    "id": 18599122,
-    "company_display": "Keysight",
-    "title": "Design Validation Intern",
-    "location": "Penang, Malaysia",
-    "url": "https://globalcareers-keysight.icims.com/jobs/57010/login",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-13T08:58:00+00:00",
-    "date_discovered": "2026-11-13T09:10:42.768865+00:00"
-  },
-  {
     "id": 18599421,
     "company_display": "Analog Devices",
     "title": "Digital Design Engineering Intern",
@@ -165,28 +33,6 @@
     "date_discovered": "2026-11-13T13:13:12.732191+00:00"
   },
   {
-    "id": 18600023,
-    "company_display": "Texas Instruments",
-    "title": "Layout Engineering Intern",
-    "location": "Oulu, Finland",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25012986",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-13T00:00:00+00:00",
-    "date_discovered": "2026-11-13T13:40:27.019125+00:00"
-  },
-  {
-    "id": 18600175,
-    "company_display": "Texas Instruments",
-    "title": "Analog IC Design Engineering Intern",
-    "location": "Oulu, Finland",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019753",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-13T00:00:00+00:00",
-    "date_discovered": "2026-11-13T14:10:14.425051+00:00"
-  },
-  {
     "id": 18600313,
     "company_display": "Analog Devices",
     "title": "Analog/Mixed Signal Engineering Intern",
@@ -196,17 +42,6 @@
     "country": "international",
     "updated_at": "2026-11-13T14:16:41.357538+00:00",
     "date_discovered": "2026-11-13T14:16:52.946684+00:00"
-  },
-  {
-    "id": 18600396,
-    "company_display": "Texas Instruments",
-    "title": "Design Verification Engineering Intern",
-    "location": "Oulu, Finland",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019766",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-13T00:00:00+00:00",
-    "date_discovered": "2026-11-13T14:40:32.894985+00:00"
   },
   {
     "id": 18600655,
@@ -275,17 +110,6 @@
     "date_discovered": "2026-11-13T18:37:06.425502+00:00"
   },
   {
-    "id": 18601810,
-    "company_display": "Texas Instruments",
-    "title": "Analog Design Eng Intern - High-Speed/RF",
-    "location": "Santa Clara, CA, USA",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016352",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-13T00:00:00+00:00",
-    "date_discovered": "2026-11-13T18:40:34.237508+00:00"
-  },
-  {
     "id": 18601982,
     "company_display": "Samsung-Semiconductor",
     "title": "Intern, SSD Firmware Development",
@@ -295,28 +119,6 @@
     "country": "us",
     "updated_at": "2026-11-13T18:59:33+00:00",
     "date_discovered": "2026-11-13T19:06:23.727392+00:00"
-  },
-  {
-    "id": 18601984,
-    "company_display": "Texas Instruments",
-    "title": "Analog Design Eng Intern - High-speed/RF/mm-wave",
-    "location": "Dallas, TX, USA",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016349",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-13T00:00:00+00:00",
-    "date_discovered": "2026-11-13T19:10:36.395845+00:00"
-  },
-  {
-    "id": 18601985,
-    "company_display": "Texas Instruments",
-    "title": "Analog Design Eng Intern - Power",
-    "location": "Dallas, TX, USA",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019495",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-13T00:00:00+00:00",
-    "date_discovered": "2026-11-13T19:10:36.452312+00:00"
   },
   {
     "id": 18602156,
@@ -361,17 +163,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-11-13T21:13:28.549105+00:00"
-  },
-  {
-    "id": 18602990,
-    "company_display": "Texas Instruments",
-    "title": "Product Engineering Failure Analysis Intern",
-    "location": "Dallas, TX, USA",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016015",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-13T00:00:00+00:00",
-    "date_discovered": "2026-11-13T21:41:59.717590+00:00"
   },
   {
     "id": 18603826,
@@ -504,50 +295,6 @@
     "country": "international",
     "updated_at": "2026-11-16T21:38:21+00:00",
     "date_discovered": "2026-11-16T22:07:29.413792+00:00"
-  },
-  {
-    "id": 18615737,
-    "company_display": "Shield AI",
-    "title": "Engineer I, PCB - New Grad (R6065)",
-    "location": "Seattle, WA, USA",
-    "url": "https://jobs.ashbyhq.com/shield/6ef12308-4d4e-4dc9-859b-0e1f0f2ba4a7",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-13T01:35:00.857000+00:00",
-    "date_discovered": "2026-11-17T02:49:00.870193+00:00"
-  },
-  {
-    "id": 18615739,
-    "company_display": "Shield AI",
-    "title": "RF Engineer I - New Grad (R6108)",
-    "location": "Seattle, WA, USA",
-    "url": "https://jobs.ashbyhq.com/shield/076e1129-ec52-4ee7-9219-dabb0541dd17",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-13T01:15:42.155000+00:00",
-    "date_discovered": "2026-11-17T02:49:00.883947+00:00"
-  },
-  {
-    "id": 18615741,
-    "company_display": "Shield AI",
-    "title": "Software Development Engineer - New Graduate",
-    "location": "San Diego, CA, USA",
-    "url": "https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-12T21:31:21.255000+00:00",
-    "date_discovered": "2026-11-17T02:49:00.898819+00:00"
-  },
-  {
-    "id": 18615749,
-    "company_display": "Shield AI",
-    "title": "2027 June Co-op - Hardware Test - #6426",
-    "location": "Dallas, TX, USA",
-    "url": "https://jobs.ashbyhq.com/shield/ec8a822c-ccbf-4b4e-b41c-2f0db5c8342d",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-12T20:16:59.595000+00:00",
-    "date_discovered": "2026-11-17T02:49:00.980788+00:00"
   },
   {
     "id": 18615960,
@@ -3190,6 +2937,17 @@
     "date_discovered": "2026-12-07T18:13:23.260520+00:00"
   },
   {
+    "id": 18731845,
+    "company_display": "BAE Systems",
+    "title": "Entry Level FPGA Design Engineer",
+    "location": "Nashua, New Hampshire, USA",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25771&siteid=5403&jobid=307622",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-07T18:04:45.673000+00:00",
+    "date_discovered": "2026-12-07T18:19:30.689019+00:00"
+  },
+  {
     "id": 18731906,
     "company_display": "Skyworks Solutions",
     "title": "Test Engineering Summer/Fall Co-Op (June - Dec '27)",
@@ -3892,5 +3650,60 @@
     "country": "international",
     "updated_at": "2026-12-13T01:22:36.687000+00:00",
     "date_discovered": "2026-12-13T02:36:25.574888+00:00"
+  },
+  {
+    "id": 18765182,
+    "company_display": "Cisco",
+    "title": "DFT Intern- ETR- Israel",
+    "location": "Caesarea, Israel; Tel Aviv-Yafo, Israel",
+    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Caesarea-Israel/DFT-Intern--ETR--Israel_2034508",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-13T20:43:50.614644+00:00",
+    "date_discovered": "2026-12-13T20:44:19.479632+00:00"
+  },
+  {
+    "id": 18765358,
+    "company_display": "Cisco",
+    "title": "DFT Intern- ETR- Israel",
+    "location": "Caesarea, Israel",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Caesarea-Israel/DFT-Intern--ETR--Israel_2034508/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-13T00:00:00+00:00",
+    "date_discovered": "2026-12-13T22:14:23.472786+00:00"
+  },
+  {
+    "id": 18765620,
+    "company_display": "Micron",
+    "title": "Intern - Digital Automation and Solutions Team Robotics",
+    "location": "Fab 10N/X, Singapore",
+    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team-Robotics_JR120203",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-14T01:06:59.233506+00:00",
+    "date_discovered": "2026-12-14T01:10:58.857361+00:00"
+  },
+  {
+    "id": 18765819,
+    "company_display": "Analog Devices",
+    "title": "Associate Engineer, Product Engineering (Mfg.)",
+    "location": "Philippines, Cavite, GTC",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Philippines-Cavite-GTC/Associate-Engineer--Product-Engineering--Mfg-_R268432",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-14T02:46:20.644038+00:00",
+    "date_discovered": "2026-12-14T02:46:41.358442+00:00"
+  },
+  {
+    "id": 18766386,
+    "company_display": "GE Vernova",
+    "title": "Engineer 1- Embedded SW Quality Test",
+    "location": "Hyderabad",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Hyderabad/Engineer-1--Embedded-SW-Quality-Test_R5059007-1",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-14T07:01:28.482170+00:00",
+    "date_discovered": "2026-12-14T07:03:07.050947+00:00"
   }
 ]
