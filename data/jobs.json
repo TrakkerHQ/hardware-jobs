@@ -11,17 +11,6 @@
     "date_discovered": "2026-11-16T03:33:40.204227+00:00"
   },
   {
-    "id": 18610743,
-    "company_display": "Honeywell",
-    "title": "Application Engineer I - UAE Nationals Only",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161674",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-16T00:00:00+00:00",
-    "date_discovered": "2026-11-16T08:06:44.760511+00:00"
-  },
-  {
     "id": 18611495,
     "company_display": "Google",
     "title": "Product Design Engineering Intern, 2027",
@@ -53,17 +42,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-11-16T13:39:14.696653+00:00"
-  },
-  {
-    "id": 18612378,
-    "company_display": "Texas Instruments",
-    "title": "Kilby Labs RF Analog Design Intern - RF Modeling",
-    "location": "Dallas, TX, USA",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016351",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-16T00:00:00+00:00",
-    "date_discovered": "2026-11-16T15:41:01.664762+00:00"
   },
   {
     "id": 18614293,
@@ -2860,6 +2838,28 @@
     "date_discovered": "2026-12-09T17:06:21.333085+00:00"
   },
   {
+    "id": 18745209,
+    "company_display": "Qualcomm",
+    "title": "FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge",
+    "location": "Cambridge, United Kingdom",
+    "url": "https://careers.qualcomm.com/careers/job/446722594015",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-09T19:45:31.100703+00:00"
+  },
+  {
+    "id": 18745210,
+    "company_display": "Qualcomm",
+    "title": "FY27 Intern - GPU Formal Engineer - 6 months, Cambridge",
+    "location": "Cambridge, United Kingdom",
+    "url": "https://careers.qualcomm.com/careers/job/446722595202",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-09T19:45:31.119748+00:00"
+  },
+  {
     "id": 18745408,
     "company_display": "Motorola Solutions",
     "title": "Edge AI Engineering Intern (Summer 2027)",
@@ -3223,17 +3223,6 @@
     "date_discovered": "2026-12-11T18:36:27.775116+00:00"
   },
   {
-    "id": 18758181,
-    "company_display": "Aerospace-Corporation",
-    "title": "2027 Hardware Security Engineer",
-    "location": "Chantilly, VA; El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Hardware-Security-Engineer_R017232",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-12-11T18:48:37.053990+00:00",
-    "date_discovered": "2026-12-11T18:48:40.586390+00:00"
-  },
-  {
     "id": 18759646,
     "company_display": "Analog Devices",
     "title": "Design Evaluation Engineering Intern",
@@ -3397,17 +3386,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-14T18:05:21.557169+00:00"
-  },
-  {
-    "id": 18769158,
-    "company_display": "Teradyne",
-    "title": "Hardware Engineering Intern, (Teradyne, North Reading, MA))",
-    "location": "North",
-    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Engineering-Intern%2C-%28Teradyne%2C-North-Reading%2C-MA%29%29-MA/1458418300/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-14T18:13:11.456694+00:00"
   },
   {
     "id": 18769460,
@@ -3716,5 +3694,137 @@
     "country": "international",
     "updated_at": "2026-12-16T00:00:00+00:00",
     "date_discovered": "2026-12-16T07:06:56.899718+00:00"
+  },
+  {
+    "id": 18781101,
+    "company_display": "Keysight",
+    "title": "Application Engineer Intern",
+    "location": "Santa Rosa, California",
+    "url": "https://careers-keysight.icims.com/jobs/61920/login",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-16T15:41:00+00:00",
+    "date_discovered": "2026-12-16T15:46:29.731279+00:00"
+  },
+  {
+    "id": 18781158,
+    "company_display": "Teradyne",
+    "title": "Factory Applications Engineer, New College Graduate, (Teradyne, North Reading, MA)",
+    "location": "North",
+    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459187400/",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-16T16:12:19.113131+00:00"
+  },
+  {
+    "id": 18781367,
+    "company_display": "Intel",
+    "title": "High Speed SerDes Post-Silicon Validation PEY",
+    "location": "Canada, Toronto",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-16T16:44:21.230460+00:00",
+    "date_discovered": "2026-12-16T16:44:43.783119+00:00"
+  },
+  {
+    "id": 18781558,
+    "company_display": "Motorola Solutions",
+    "title": "Upgrade Operations Engineering Intern - Summer 2027",
+    "location": "Greater Chicago Area, More...",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-Intern---Summer-2027_R71547",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-16T17:15:59.962895+00:00",
+    "date_discovered": "2026-12-16T17:16:19.671610+00:00"
+  },
+  {
+    "id": 18782975,
+    "company_display": "Rockwell Automation",
+    "title": "Paid Embedded Software, Intern",
+    "location": "Katowice, Poland",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Katowice-Poland/Paid-Embedded-Software--Intern_R26-7772",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-16T21:48:06.051551+00:00",
+    "date_discovered": "2026-12-16T21:48:06.693599+00:00"
+  },
+  {
+    "id": 18783014,
+    "company_display": "Teradyne",
+    "title": "Hardware Verification Engineering Intern (Teradyne, North Reading, MA)",
+    "location": "North",
+    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineering-Intern-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459375400/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-16T22:13:00.292726+00:00"
+  },
+  {
+    "id": 18783042,
+    "company_display": "Qualcomm",
+    "title": "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon",
+    "location": "Hod Hasharon, Haifa District, Israel",
+    "url": "https://careers.qualcomm.com/careers/job/446722756792",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-16T22:13:59.152562+00:00"
+  },
+  {
+    "id": 18783126,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineer (Design) - Intern",
+    "location": "Moorestown, NJ",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478247774",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-16T22:22:04.847447+00:00"
+  },
+  {
+    "id": 18783127,
+    "company_display": "Lockheed Martin",
+    "title": "Systems Engineer (Integration & Test) - Intern",
+    "location": "Moorestown, NJ",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257452",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-16T22:22:04.851841+00:00"
+  },
+  {
+    "id": 18783303,
+    "company_display": "Meta",
+    "title": "ASIC Engineer, Performance Architecture and Modeling (University Grad)",
+    "location": "Sunnyvale, CA",
+    "url": "https://www.metacareers.com/profile/job_details/1182958034123806/",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-16T23:05:11+00:00",
+    "date_discovered": "2026-12-16T23:11:55.638653+00:00"
+  },
+  {
+    "id": 18783440,
+    "company_display": "Raytheon",
+    "title": "IMAT Systems Engineering Co-op (Summer/Fall 2027)",
+    "location": "US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd NE ~ BLDG 105",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/IMAT-Systems-Engineering-Co-op--Summer-Fall-2027-_01895078",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-16T23:37:34.129012+00:00",
+    "date_discovered": "2026-12-16T23:42:50.887700+00:00"
+  },
+  {
+    "id": 18783530,
+    "company_display": "Figure AI",
+    "title": "Embedded Software Engineering Intern [Summer 2027]",
+    "location": "San Jose, CA",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-16T23:36:08+00:00",
+    "date_discovered": "2026-12-17T00:05:51.297205+00:00"
   }
 ]
