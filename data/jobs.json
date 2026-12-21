@@ -1,192 +1,5 @@
 [
   {
-    "id": 18629015,
-    "company_display": "Boeing",
-    "title": "Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems)",
-    "location": "USA - El Segundo, CA",
-    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---El-Segundo-CA/Entry-Level-Command-and-Data-Handling-Network-Engineer--Autonomous-Navigation-Systems-_JR2026530181",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-19T03:13:24.053101+00:00",
-    "date_discovered": "2026-11-19T03:13:35.887609+00:00"
-  },
-  {
-    "id": 18629685,
-    "company_display": "Lseg",
-    "title": "Graduate Associate (Hardware Acceretation)",
-    "location": "Colombo, Sri Lanka",
-    "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Graduate_Careers/job/Colombo-Sri-Lanka/Graduate-Associate--Hardware-Acceretation-_R0125412-1",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-19T06:12:00.545617+00:00",
-    "date_discovered": "2026-11-19T06:12:02.016187+00:00"
-  },
-  {
-    "id": 18629917,
-    "company_display": "Apple",
-    "title": "iPad Product Design Intern",
-    "location": "China",
-    "url": "https://jobs.apple.com/en-us/details/200695601/ipad-product-design-intern?team=HRDWR",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-19T07:03:25.591000+00:00",
-    "date_discovered": "2026-11-19T08:02:27.975090+00:00"
-  },
-  {
-    "id": 18630152,
-    "company_display": "Keysight",
-    "title": "PCB Design Intern",
-    "location": "Penang, Malaysia",
-    "url": "https://globalcareers-keysight.icims.com/jobs/57011/login",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-19T08:31:00+00:00",
-    "date_discovered": "2026-11-19T09:11:08.175789+00:00"
-  },
-  {
-    "id": 18630808,
-    "company_display": "Globalfoundries",
-    "title": "Design-for-Test Engineer (2027 New College Graduate)",
-    "location": "USA - Texas - Richardson",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/Sr-Engineer-Design_JR-2604155",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-19T12:45:28.072325+00:00",
-    "date_discovered": "2026-11-19T12:45:52.883001+00:00"
-  },
-  {
-    "id": 18630988,
-    "company_display": "Rockwell Automation",
-    "title": "Firmware Security Engineer \u2013 Fresh Graduate",
-    "location": "Singapore",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Singapore-Singapore/Firmware-Security-Engineer---Fresh-Graduate_R26-9120-1",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-19T13:17:19.955915+00:00",
-    "date_discovered": "2026-11-19T13:17:24.627995+00:00"
-  },
-  {
-    "id": 18631255,
-    "company_display": "Skyworks Solutions",
-    "title": "Product Engineering Winter/Spring Co-Op (Jan-June '27)",
-    "location": "Irvine, CA",
-    "url": "https://careers.skyworksinc.com/job/Irvine-Product-Engineering-WinterSpring-Co-Op-%28Jan-June-'27%29-CA-92617/1452146800/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-19T14:13:52.026562+00:00"
-  },
-  {
-    "id": 18631653,
-    "company_display": "Vishay",
-    "title": "Product Marketing Engineering Intern",
-    "location": "Yankton, SD",
-    "url": "https://vishay.wd3.myworkdayjobs.com/en-US/VishayCareers/job/Yankton-SD/Product-Marketing-Engineering-Intern_JR-22082",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-19T15:17:13.649284+00:00",
-    "date_discovered": "2026-11-19T15:17:14.772184+00:00"
-  },
-  {
-    "id": 18631807,
-    "company_display": "Analog Devices",
-    "title": "Digital Design Engineering\u200b Intern",
-    "location": "Spain, Valencia, Cortes Valencianas",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Spain-Valencia-Cortes-Valencianas/Digital-Design-Engineering--Intern_R267043",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-19T15:46:46.893720+00:00",
-    "date_discovered": "2026-11-19T15:46:49.264928+00:00"
-  },
-  {
-    "id": 18632314,
-    "company_display": "Skyworks Solutions",
-    "title": "Semiconductor Packaging Summer Intern (May - Aug '27)",
-    "location": "Irvine, CA",
-    "url": "https://careers.skyworksinc.com/job/Irvine-Semiconductor-Packaging-Summer-Intern-%28May-Aug-'27%29-CA-92617/1452252300/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-19T17:13:18.978595+00:00"
-  },
-  {
-    "id": 18632433,
-    "company_display": "Lightmatter",
-    "title": "Analog Engineering Intern - Summer 2027",
-    "location": "Boston, MA; Mountain View, CA",
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-19T17:20:34+00:00",
-    "date_discovered": "2026-11-19T17:36:10.610293+00:00"
-  },
-  {
-    "id": 18632434,
-    "company_display": "Lightmatter",
-    "title": "Analog Engineering Intern - Summer 2027",
-    "location": "Mountain View, CA",
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-19T17:18:23+00:00",
-    "date_discovered": "2026-11-19T17:36:10.662138+00:00"
-  },
-  {
-    "id": 18632799,
-    "company_display": "Lightmatter",
-    "title": "Silicon Validation & Test Automation, Intern Summer 2027",
-    "location": "Mountain View, CA",
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-19T18:27:57+00:00",
-    "date_discovered": "2026-11-19T18:36:03.982129+00:00"
-  },
-  {
-    "id": 18633499,
-    "company_display": "Amazon",
-    "title": "Post-Silicon Systems Validation Engineer I, Annapurna Labs",
-    "location": "Austin, Texas, USA",
-    "url": "https://www.amazon.jobs/en/jobs/10502826/post-silicon-systems-validation-engineer-i-annapurna-labs",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-19T20:18:44.567971+00:00"
-  },
-  {
-    "id": 18633586,
-    "company_display": "L3Harris",
-    "title": "Associate, Systems Engineering (Colorado Springs, CO)",
-    "location": "Colorado Springs, CO",
-    "url": "https://careers.l3harris.com/en/job/colorado-springs/associate-systems-engineering-colorado-springs-co/4832/93692588976",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-19T20:40:30.107578+00:00"
-  },
-  {
-    "id": 18633941,
-    "company_display": "Skyworks Solutions",
-    "title": "BAW Engineering Summer/Fall Co-Op (June - Dec '27)",
-    "location": "Irvine, CA",
-    "url": "https://careers.skyworksinc.com/job/Irvine-BAW-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1452400400/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-19T21:43:16.254391+00:00"
-  },
-  {
-    "id": 18634538,
-    "company_display": "Lucid Motors",
-    "title": "Intern, Embedded Software, Summer 2027",
-    "location": "Newark, CA",
-    "url": "https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-19T23:14:26+00:00",
-    "date_discovered": "2026-11-19T23:36:20.897212+00:00"
-  },
-  {
     "id": 18635573,
     "company_display": "Analog Devices",
     "title": "Associate Engineer, Test Engineering - Product Development",
@@ -3113,17 +2926,6 @@
     "date_discovered": "2026-12-16T16:12:19.113131+00:00"
   },
   {
-    "id": 18781367,
-    "company_display": "Intel",
-    "title": "High Speed SerDes Post-Silicon Validation PEY",
-    "location": "Canada, Toronto",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-16T16:44:21.230460+00:00",
-    "date_discovered": "2026-12-16T16:44:43.783119+00:00"
-  },
-  {
     "id": 18781558,
     "company_display": "Motorola Solutions",
     "title": "Upgrade Operations Engineering Intern - Summer 2027",
@@ -3144,17 +2946,6 @@
     "country": "international",
     "updated_at": "2026-12-16T21:48:06.051551+00:00",
     "date_discovered": "2026-12-16T21:48:06.693599+00:00"
-  },
-  {
-    "id": 18783014,
-    "company_display": "Teradyne",
-    "title": "Hardware Verification Engineering Intern (Teradyne, North Reading, MA)",
-    "location": "North",
-    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineering-Intern-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459375400/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-16T22:13:00.292726+00:00"
   },
   {
     "id": 18783042,
@@ -3353,17 +3144,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-17T14:13:39.926948+00:00"
-  },
-  {
-    "id": 18786943,
-    "company_display": "Intel",
-    "title": "High Speed SerDes Logic Design PEY",
-    "location": "Canada, Toronto",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-17T16:13:59.633535+00:00",
-    "date_discovered": "2026-12-17T16:14:13.508993+00:00"
   },
   {
     "id": 18787023,
@@ -3672,5 +3452,16 @@
     "country": "us",
     "updated_at": "2026-12-18T23:47:19.769179+00:00",
     "date_discovered": "2026-12-18T23:47:20.145047+00:00"
+  },
+  {
+    "id": 18799771,
+    "company_display": "Synopsys",
+    "title": "ASIC Digital Design Internship",
+    "location": "Yerevan, Armenia",
+    "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Internship-19974/19974?businessTitle=ASIC+Digital+Design+Internship",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-20T17:39:50.345058+00:00"
   }
 ]
