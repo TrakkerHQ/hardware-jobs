@@ -2519,17 +2519,6 @@
     "date_discovered": "2026-12-15T18:10:19.997458+00:00"
   },
   {
-    "id": 18775679,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - RF & Digital HW Intern - Kfar Netter",
-    "location": "Kfar-Netter, Israel",
-    "url": "https://careers.qualcomm.com/careers/job/446722712848",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-15T18:14:59.231350+00:00"
-  },
-  {
     "id": 18776401,
     "company_display": "Onsemi",
     "title": "Summer 2027 - Device and Layout Engineering Intern",
@@ -2715,17 +2704,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-16T22:22:04.851841+00:00"
-  },
-  {
-    "id": 18783303,
-    "company_display": "Meta",
-    "title": "ASIC Engineer, Performance Architecture and Modeling (University Grad)",
-    "location": "Sunnyvale, CA",
-    "url": "https://www.metacareers.com/profile/job_details/1182958034123806/",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-12-16T23:05:11+00:00",
-    "date_discovered": "2026-12-16T23:11:55.638653+00:00"
   },
   {
     "id": 18783440,
@@ -3245,14 +3223,102 @@
     "date_discovered": "2026-12-21T23:35:45.909820+00:00"
   },
   {
-    "id": 18805623,
+    "id": 18807212,
+    "company_display": "Analog Devices",
+    "title": "Designer I, PCB Layout Engineering",
+    "location": "Thailand, Chon Buri",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Thailand-Chon-Buri/Designer-I--PCB-Layout-Engineering_R269650",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-22T10:09:37.874156+00:00",
+    "date_discovered": "2026-12-22T10:09:45.998955+00:00"
+  },
+  {
+    "id": 18807442,
+    "company_display": "Lockheed Martin",
+    "title": "Engineering Intern",
+    "location": "Liverpool, NY",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360403",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-22T11:14:58.203920+00:00"
+  },
+  {
+    "id": 18807704,
+    "company_display": "ICEYE",
+    "title": "Intern - AIT Engineering",
+    "location": "Athens",
+    "url": "https://jobs.ashbyhq.com/iceye/46e14931-12f9-4d9a-a5b0-943251e89397",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-22T12:58:15.816000+00:00",
+    "date_discovered": "2026-12-22T13:06:29.334458+00:00"
+  },
+  {
+    "id": 18808791,
+    "company_display": "Eaton",
+    "title": "Electronics Hardware Engineer Intern",
+    "location": "Moon Township, Pennsylvania, USA",
+    "url": "https://eaton.eightfold.ai/careers/job/687240985494",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-22T16:22:44.272642+00:00"
+  },
+  {
+    "id": 18808894,
+    "company_display": "Analog Devices",
+    "title": "Design Verification Engineering Intern",
+    "location": "USA, AZ, Chandler, East Elliot",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-22T16:44:14.384258+00:00",
+    "date_discovered": "2026-12-22T16:44:27.691125+00:00"
+  },
+  {
+    "id": 18809074,
     "company_display": "Amazon",
-    "title": "Mission Operations Engineer I, Amazon Leo Government",
-    "location": "Northridge, California, USA",
-    "url": "https://www.amazon.jobs/en/jobs/10634904/mission-operations-engineer-i-amazon-leo-government",
+    "title": "Data Centre Technician - 2027 Internship",
+    "location": "Paris, Ile-de-France, FRA",
+    "url": "https://www.amazon.jobs/en/jobs/10635380/data-centre-technician-2027-internship",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-22T17:18:11.192585+00:00"
+  },
+  {
+    "id": 18809199,
+    "company_display": "Cobot",
+    "title": "Robotics Integration Engineering Intern",
+    "location": "Santa Clara",
+    "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-22T18:03:19.584000+00:00",
+    "date_discovered": "2026-12-22T18:06:29.865823+00:00"
+  },
+  {
+    "id": 18809261,
+    "company_display": "Teradyne",
+    "title": "Hardware Engineering Intern, (Teradyne, Agoura Hills, CA)",
+    "location": "Agoura Hills, CA",
+    "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Engineering-Intern%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1460747200/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-22T18:11:15.371627+00:00"
+  },
+  {
+    "id": 18809651,
+    "company_display": "L3Harris",
+    "title": "Associate, Integration & Test Engineer",
+    "location": "Palm Bay, Brevard, FL",
+    "url": "https://careers.l3harris.com/en/job/palm-bay/associate-integration-and-test-engineer/4832/104936757760",
     "skill_level": "entry",
     "country": "us",
     "updated_at": null,
-    "date_discovered": "2026-12-22T00:47:40.566082+00:00"
+    "date_discovered": "2026-12-22T19:40:24.615213+00:00"
   }
 ]
