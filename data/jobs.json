@@ -154,17 +154,6 @@
     "date_discovered": "2026-11-23T21:47:26.586192+00:00"
   },
   {
-    "id": 18654053,
-    "company_display": "Illinois Tool Works",
-    "title": "Software or Computer Engineer Intern - Summer 2027",
-    "location": "Fairmont, Minnesota, USA",
-    "url": "https://itw.wd5.myworkdayjobs.com/External/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T00:00:00+00:00",
-    "date_discovered": "2026-11-23T23:13:33.779015+00:00"
-  },
-  {
     "id": 18654330,
     "company_display": "SharkNinja",
     "title": "Summer 2027: Firmware Engineering Intern, Advanced Development (May to August)",
@@ -3014,17 +3003,6 @@
     "date_discovered": "2026-12-18T16:46:48.257049+00:00"
   },
   {
-    "id": 18793051,
-    "company_display": "Mit-Lincoln-Laboratory",
-    "title": "Summer Research Program Intern 2027, Applied Space Systems (Group 09-97)",
-    "location": "Lexington, MA",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Applied-Space-Systems-%28Group-09-97%29-MA-02420/1459971900/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-18T17:13:50.147606+00:00"
-  },
-  {
     "id": 18793404,
     "company_display": "Qualcomm",
     "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
@@ -3190,17 +3168,6 @@
     "date_discovered": "2026-12-21T18:11:46.753834+00:00"
   },
   {
-    "id": 18804061,
-    "company_display": "Analog Devices",
-    "title": "Embedded Intern",
-    "location": "India, Bangalore, Nova",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore-Nova/Embedded-Intern_R269123",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-21T19:15:29.093695+00:00",
-    "date_discovered": "2026-12-21T19:15:34.359137+00:00"
-  },
-  {
     "id": 18805121,
     "company_display": "Ametek",
     "title": "Intern- Integrated Production Services Design",
@@ -3320,5 +3287,236 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-22T19:40:24.615213+00:00"
+  },
+  {
+    "id": 18811560,
+    "company_display": "Tesla",
+    "title": "AI Hardware Physical Design Engineer Intern - AI Hardware",
+    "location": "Palo Alto, CA; Austin, TX; Fort Collins, CO",
+    "url": "https://www.tesla.com/careers/search/job/281233",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-08-26T14:02:39+00:00",
+    "date_discovered": "2026-12-23T02:21:21.618408+00:00"
+  },
+  {
+    "id": 18811571,
+    "company_display": "Tesla",
+    "title": "AI Hardware Design Verification Engineer Intern - AI Hardware - Tesla AI",
+    "location": "Palo Alto, CA; Austin, TX",
+    "url": "https://www.tesla.com/careers/search/job/285088",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-09-29T22:29:11+00:00",
+    "date_discovered": "2026-12-23T02:21:21.845163+00:00"
+  },
+  {
+    "id": 18811572,
+    "company_display": "Tesla",
+    "title": "AI Hardware RTL Design Engineer Intern - AI Hardware",
+    "location": "Palo Alto, CA; Austin, TX",
+    "url": "https://www.tesla.com/careers/search/job/285089",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-09-29T22:29:09+00:00",
+    "date_discovered": "2026-12-23T02:21:21.858586+00:00"
+  },
+  {
+    "id": 18811578,
+    "company_display": "Tesla",
+    "title": "Hardware Validation Engineer Intern - Optimus",
+    "location": "Palo Alto, CA",
+    "url": "https://www.tesla.com/careers/search/job/291556",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-02T02:56:10+00:00",
+    "date_discovered": "2026-12-23T02:21:21.888467+00:00"
+  },
+  {
+    "id": 18811586,
+    "company_display": "Tesla",
+    "title": "Firmware Engineer Intern - New Programs Engineering",
+    "location": "Fremont, CA",
+    "url": "https://www.tesla.com/careers/search/job/291785",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-08T23:40:48+00:00",
+    "date_discovered": "2026-12-23T02:21:21.952690+00:00"
+  },
+  {
+    "id": 18811590,
+    "company_display": "Tesla",
+    "title": "Embedded Software Engineer Intern - High Voltage Systems",
+    "location": "Palo Alto, CA",
+    "url": "https://www.tesla.com/careers/search/job/283996",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-14T23:11:52+00:00",
+    "date_discovered": "2026-12-23T02:21:21.985984+00:00"
+  },
+  {
+    "id": 18811604,
+    "company_display": "Tesla",
+    "title": "Embedded Software Engineer Intern",
+    "location": "Palo Alto, CA",
+    "url": "https://www.tesla.com/careers/search/job/293546",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-21T19:44:31+00:00",
+    "date_discovered": "2026-12-23T02:21:22.127103+00:00"
+  },
+  {
+    "id": 18811845,
+    "company_display": "GM",
+    "title": "2027 Summer Intern \u2013 Research and Development - Power Electronics & Energy Conversion Systems",
+    "location": "Pontiac, Michigan plus 1 location",
+    "url": "https://search-careers.gm.com/en/jobs/jr-202623048/2027-summer-intern-research-and-development-power-electronics-energy-conversion-systems/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T02:54:18.739390+00:00"
+  },
+  {
+    "id": 18811979,
+    "company_display": "TSMC",
+    "title": "Semiconductor Process R&D Intern",
+    "location": "Taiwan",
+    "url": "https://careers.tsmc.com/en_US/careers/JobDetail?jobId=22836&source=External%2BCareer%2BSite",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T03:02:06.240322+00:00"
+  },
+  {
+    "id": 18811980,
+    "company_display": "TSMC",
+    "title": "IC Design Intern",
+    "location": "Taiwan",
+    "url": "https://careers.tsmc.com/en_US/careers/JobDetail?jobId=22837&source=External%2BCareer%2BSite",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T03:02:06.245914+00:00"
+  },
+  {
+    "id": 18811986,
+    "company_display": "TSMC",
+    "title": "Design and Technology Platform (DTP) Intern",
+    "location": "Taiwan",
+    "url": "https://careers.tsmc.com/en_US/careers/JobDetail?jobId=22838&source=External%2BCareer%2BSite",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T03:02:06.271862+00:00"
+  },
+  {
+    "id": 18812251,
+    "company_display": "Lockheed Martin",
+    "title": "Graduate Hardware Engineer - August 2027 intake",
+    "location": "Williamtown, AUS; Mawson Lakes, AUS",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478573298",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T04:03:10.632918+00:00"
+  },
+  {
+    "id": 18812313,
+    "company_display": "Emerson",
+    "title": "Intern-Marketing & Proposals",
+    "location": "NOIDA, UTTAR PRADESH, India",
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015717",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-23T00:00:00+00:00",
+    "date_discovered": "2026-12-23T05:07:11.549950+00:00"
+  },
+  {
+    "id": 18813100,
+    "company_display": "Teradyne",
+    "title": "Hardware Engineer Intern (IST, Philippines:Cebu)",
+    "location": "Lapu-Lapu City",
+    "url": "https://jobs.teradyne.com/Teradyne/job/Lapu-Lapu-City-Hardware-Engineer-Intern-%28IST%2C-PhilippinesCebu%29/1460925200/",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T10:08:03.501321+00:00"
+  },
+  {
+    "id": 18813199,
+    "company_display": "Lockheed Martin",
+    "title": "FPGA Design or Verification Intern - Graduate Student",
+    "location": "Sunnyvale, CA; Highlands Ranch, CO",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478698431",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T10:17:10.970253+00:00"
+  },
+  {
+    "id": 18813335,
+    "company_display": "Ericsson",
+    "title": "Intern-FU developer",
+    "location": "Beijing, China",
+    "url": "https://ericsson.eightfold.ai/careers/job/563121777895401",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T11:19:01.475104+00:00"
+  },
+  {
+    "id": 18814592,
+    "company_display": "Booz Allen Hamilton",
+    "title": "Hardware Test Engineer Intern",
+    "location": "Rome, NY",
+    "url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-23T16:10:26.421295+00:00",
+    "date_discovered": "2026-12-23T16:11:58.578531+00:00"
+  },
+  {
+    "id": 18814909,
+    "company_display": "Qualcomm",
+    "title": "FY27 Intern - V&M HW - 3 - 6 months, Cambridge",
+    "location": "Cambridge, United Kingdom",
+    "url": "https://careers.qualcomm.com/careers/job/446721846554",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T17:15:20.691307+00:00"
+  },
+  {
+    "id": 18815209,
+    "company_display": "Mit-Lincoln-Laboratory",
+    "title": "Summer Research Program Intern 2027, Applied Space Systems (Group 09-97)",
+    "location": "Lexington, MA",
+    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Applied-Space-Systems-%28Group-09-97%29-MA-02420/1461051700/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T18:13:56.867885+00:00"
+  },
+  {
+    "id": 18815435,
+    "company_display": "Analog Devices",
+    "title": "Analog Design Engineer Intern",
+    "location": "USA, AZ, Chandler, East Elliot",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-23T18:45:56.820471+00:00",
+    "date_discovered": "2026-12-23T18:45:58.336890+00:00"
+  },
+  {
+    "id": 18816093,
+    "company_display": "Intel",
+    "title": "High Speed SerDes Analog Physical Design Layout PEY",
+    "location": "Canada, Toronto",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-23T20:45:30.510523+00:00",
+    "date_discovered": "2026-12-23T20:45:33.088121+00:00"
   }
 ]
