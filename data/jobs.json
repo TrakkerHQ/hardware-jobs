@@ -1,170 +1,5 @@
 [
   {
-    "id": 18648265,
-    "company_display": "Globalfoundries",
-    "title": "Digital Design Intern (System IP Verification), Taiwan",
-    "location": "TWN - T'ai-wan - Hsinchu",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/TWN---Tai-wan---Hsinchu/Digital-Design-Intern--System-IP-Verification---Taiwan_JR-2604021",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-23T02:45:21.125208+00:00",
-    "date_discovered": "2026-11-23T02:45:55.103855+00:00"
-  },
-  {
-    "id": 18649214,
-    "company_display": "Silicon-Labs",
-    "title": "Summer Internship, Module Hardware 2027",
-    "location": "Espoo",
-    "url": "https://silabs.wd1.myworkdayjobs.com/en-US/SiliconLabsCareers/job/Espoo/Summer-Internship--Module-Hardware-2027_21196-1",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-23T08:13:54.634038+00:00",
-    "date_discovered": "2026-11-23T08:13:55.173356+00:00"
-  },
-  {
-    "id": 18649220,
-    "company_display": "NVIDIA",
-    "title": "Product Test Engineer (RDSS Intern)",
-    "location": "Taiwan, Hsinchu",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Product-Test-Engineer--RDSS-Intern-_JR2028595",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-23T09:04:22.918077+00:00",
-    "date_discovered": "2026-11-23T09:06:42.970881+00:00"
-  },
-  {
-    "id": 18649442,
-    "company_display": "STMicroelectronics",
-    "title": "MCU Hardware Intern (Cadence assistant)",
-    "location": "Shanghai, China",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173712906",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-23T10:07:02.916952+00:00"
-  },
-  {
-    "id": 18649859,
-    "company_display": "Zf",
-    "title": "Hardware Intern",
-    "location": "Shanghai",
-    "url": "https://jobs.zf.com/job/Shanghai-Hardware-Intern-SH-201814/1459703733/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-23T12:08:40.421378+00:00"
-  },
-  {
-    "id": 18649888,
-    "company_display": "Keysight",
-    "title": "Hardware Security Research Internship \u2013 Embedded Systems, Fault Injection & Side-Channel Analysis",
-    "location": "Delft, Netherlands",
-    "url": "https://globalcareers-keysight.icims.com/jobs/58026/login",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-23T11:57:00+00:00",
-    "date_discovered": "2026-11-23T12:11:02.345605+00:00"
-  },
-  {
-    "id": 18650761,
-    "company_display": "Globalfoundries",
-    "title": "Corporate Application Engineer, Physical AI (2027 New College Graduate)",
-    "location": "Richardson; Austin",
-    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/Richardson/Corporate-Application-Engineer--Physical-AI--2027-New-College-Graduate-_JR-2605627",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-23T14:45:20.558806+00:00",
-    "date_discovered": "2026-11-23T14:45:46.064343+00:00"
-  },
-  {
-    "id": 18650970,
-    "company_display": "Cadence Design Systems",
-    "title": "Digital Electronics Engineering Intern (3-6 months)",
-    "location": "EDINBURGH 01",
-    "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/EDINBURGH-01/Digital-Electronics-Engineering-Intern--3-6-months-_R57319",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-23T15:17:04.350117+00:00",
-    "date_discovered": "2026-11-23T15:17:09.281915+00:00"
-  },
-  {
-    "id": 18651136,
-    "company_display": "Hp",
-    "title": "Personal Systems Engineering Internship",
-    "location": "Spring, Texas, USA",
-    "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T15:47:11.665627+00:00",
-    "date_discovered": "2026-11-23T15:47:12.696605+00:00"
-  },
-  {
-    "id": 18651369,
-    "company_display": "Marvell",
-    "title": "Analog Design Intern",
-    "location": "Ottawa, Canada",
-    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ottawa-Canada/Analog-Design-Intern_2604621",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-23T16:17:15.870312+00:00",
-    "date_discovered": "2026-11-23T16:17:16.612957+00:00"
-  },
-  {
-    "id": 18652002,
-    "company_display": "General Matter",
-    "title": "Design Reliability Engineer (New Grad)",
-    "location": "Los Angeles, CA",
-    "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5492316008",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-23T18:04:25+00:00",
-    "date_discovered": "2026-11-23T18:06:14.056121+00:00"
-  },
-  {
-    "id": 18652700,
-    "company_display": "Skyworks Solutions",
-    "title": "Product Engineering Summer/Fall Co-Op (June-Dec'27)",
-    "location": "Irvine, CA",
-    "url": "https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec'27%29-CA-92617/1453124300/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-23T19:43:25.231826+00:00"
-  },
-  {
-    "id": 18653264,
-    "company_display": "IBM",
-    "title": "Test Automation Engineer - Junior",
-    "location": "GUADALAJARA, MX",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=145961",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-23T21:12:05.718191+00:00"
-  },
-  {
-    "id": 18653544,
-    "company_display": "Avav",
-    "title": "Product Engineering Intern",
-    "location": "Simi Valley, CA",
-    "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T21:47:25.878872+00:00",
-    "date_discovered": "2026-11-23T21:47:26.586192+00:00"
-  },
-  {
-    "id": 18654330,
-    "company_display": "SharkNinja",
-    "title": "Summer 2027: Firmware Engineering Intern, Advanced Development (May to August)",
-    "location": "Needham, MA, USA",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T00:02:50+00:00",
-    "date_discovered": "2026-11-24T00:07:27.593751+00:00"
-  },
-  {
     "id": 18655569,
     "company_display": "NVIDIA",
     "title": "Mixed Signal Circuit Designer (RDSS Intern)",
@@ -185,17 +20,6 @@
     "country": "international",
     "updated_at": "2026-11-24T03:38:54.304452+00:00",
     "date_discovered": "2026-11-24T03:41:32.918905+00:00"
-  },
-  {
-    "id": 18656312,
-    "company_display": "Emerson",
-    "title": "Hardware Development Engineer Intern",
-    "location": "Shanghai, China",
-    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014203",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-24T00:00:00+00:00",
-    "date_discovered": "2026-11-24T07:06:18.369757+00:00"
   },
   {
     "id": 18657253,
@@ -2871,17 +2695,6 @@
     "date_discovered": "2026-12-17T20:07:18.889733+00:00"
   },
   {
-    "id": 18788338,
-    "company_display": "L3Harris",
-    "title": "Intern, Systems Engineer",
-    "location": "Palm Bay, Brevard, FL",
-    "url": "https://careers.l3harris.com/en/job/palm-bay/intern-systems-engineer/4832/104733155424",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-17T20:40:51.759828+00:00"
-  },
-  {
     "id": 18788522,
     "company_display": "KLA",
     "title": "Product Development Engineering intern",
@@ -3168,6 +2981,17 @@
     "date_discovered": "2026-12-21T18:11:46.753834+00:00"
   },
   {
+    "id": 18803805,
+    "company_display": "IBM",
+    "title": "Entry level Hardware Developer - Austin, TX - 2027",
+    "location": "Austin, USA",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149759",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-21T18:41:07.643078+00:00"
+  },
+  {
     "id": 18805121,
     "company_display": "Ametek",
     "title": "Intern- Integrated Production Services Design",
@@ -3421,17 +3245,6 @@
     "date_discovered": "2026-12-23T04:03:10.632918+00:00"
   },
   {
-    "id": 18812313,
-    "company_display": "Emerson",
-    "title": "Intern-Marketing & Proposals",
-    "location": "NOIDA, UTTAR PRADESH, India",
-    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015717",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-23T00:00:00+00:00",
-    "date_discovered": "2026-12-23T05:07:11.549950+00:00"
-  },
-  {
     "id": 18813100,
     "company_display": "Teradyne",
     "title": "Hardware Engineer Intern (IST, Philippines:Cebu)",
@@ -3518,5 +3331,27 @@
     "country": "international",
     "updated_at": "2026-12-23T20:45:30.510523+00:00",
     "date_discovered": "2026-12-23T20:45:33.088121+00:00"
+  },
+  {
+    "id": 18818448,
+    "company_display": "Cummins",
+    "title": "Electronic Systems - Summer Internship Positions",
+    "location": "Columbus, IN, USA",
+    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1006/job/2444384",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-24T00:00:00+00:00",
+    "date_discovered": "2026-12-24T06:07:05.123092+00:00"
+  },
+  {
+    "id": 18818449,
+    "company_display": "Cummins",
+    "title": "Electronic Systems - Co-Op Positions",
+    "location": "Columbus, IN, USA",
+    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1006/job/2444383",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-24T00:00:00+00:00",
+    "date_discovered": "2026-12-24T06:07:05.143993+00:00"
   }
 ]
