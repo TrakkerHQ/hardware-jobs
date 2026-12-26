@@ -1,159 +1,5 @@
 [
   {
-    "id": 18655569,
-    "company_display": "NVIDIA",
-    "title": "Mixed Signal Circuit Designer (RDSS Intern)",
-    "location": "Taiwan, Taipei; Taiwan, Hsinchu",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Mixed-Signal-Circuit-Designer--RDSS-Intern-_JR2030537",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-24T03:38:53.843511+00:00",
-    "date_discovered": "2026-11-24T03:41:32.881345+00:00"
-  },
-  {
-    "id": 18655570,
-    "company_display": "NVIDIA",
-    "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)",
-    "location": "Taiwan, Hsinchu",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Analog-Circuit-Designer--RDSS-Intern-_JR2030298",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-24T03:38:54.304452+00:00",
-    "date_discovered": "2026-11-24T03:41:32.918905+00:00"
-  },
-  {
-    "id": 18657253,
-    "company_display": "STMicroelectronics",
-    "title": "Internship M/F: Analysis and Implementation of Post-Quantum Cryptographic Schemes",
-    "location": "Zaventem, Belgium",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173735962",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T12:07:02.647838+00:00"
-  },
-  {
-    "id": 18658172,
-    "company_display": "Cisco",
-    "title": "Technical Intern I",
-    "location": "Prague, Czech Republic",
-    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Prague-Czech-Republic/Technical-Intern-I_2028373",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-24T14:44:35.455496+00:00",
-    "date_discovered": "2026-11-24T14:44:37.049009+00:00"
-  },
-  {
-    "id": 18658735,
-    "company_display": "STMicroelectronics",
-    "title": "PFE Internship 2027 - AI-Driven Debug Agent for Cross-Domain Root Cause Analysis in STM32 FPGA Validation",
-    "location": "Tunis, Tunisia",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738126",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T16:12:45.913444+00:00"
-  },
-  {
-    "id": 18658738,
-    "company_display": "STMicroelectronics",
-    "title": "PFE Internship 2027- AI-Based Feature Modeling for Flash/NVM IPs",
-    "location": "Tunis, Tunisia",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738093",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T16:12:45.959347+00:00"
-  },
-  {
-    "id": 18658921,
-    "company_display": "STMicroelectronics",
-    "title": "PFE Internship 2027 - AI-Powered STM32 Characterization and Test Automation",
-    "location": "Tunis, Tunisia",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173722819",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T16:42:36.092385+00:00"
-  },
-  {
-    "id": 18659187,
-    "company_display": "Cadence Design Systems",
-    "title": "Internship \u2013 Design Engineer",
-    "location": "PARIS, FRANCE",
-    "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/PARIS-FRANCE/Internship---Design-Engineer_R57218",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-24T17:17:38.819161+00:00",
-    "date_discovered": "2026-11-24T17:17:42.719933+00:00"
-  },
-  {
-    "id": 18659325,
-    "company_display": "Skyworks Solutions",
-    "title": "Firmware Co-Op",
-    "location": "Hillsboro, OR",
-    "url": "https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T17:44:08.670660+00:00"
-  },
-  {
-    "id": 18659551,
-    "company_display": "Cadence Design Systems",
-    "title": "Embedded Systems Verification Engineer Intern",
-    "location": "OUJDA 01",
-    "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/OUJDA-01/Embedded-Systems-Verification-Engineer-Intern_R57191",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-24T18:17:31.925172+00:00",
-    "date_discovered": "2026-11-24T18:17:36.082877+00:00"
-  },
-  {
-    "id": 18661192,
-    "company_display": "Lightmatter",
-    "title": "Design Verification, Intern Summer 2027",
-    "location": "Mountain View, CA",
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T22:58:59+00:00",
-    "date_discovered": "2026-11-24T23:06:25.219168+00:00"
-  },
-  {
-    "id": 18661193,
-    "company_display": "Lightmatter",
-    "title": "Design Verification, Intern Summer 2027",
-    "location": "Boston, MA",
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T22:59:01+00:00",
-    "date_discovered": "2026-11-24T23:06:25.231490+00:00"
-  },
-  {
-    "id": 18661556,
-    "company_display": "Meta",
-    "title": "ASIC Engineer, Performance Architecture and Modeling (University Grad)",
-    "location": "Sunnyvale, CA; Austin, TX",
-    "url": "https://www.metacareers.com/profile/job_details/1451659813754708/",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-25T00:05:11+00:00",
-    "date_discovered": "2026-11-25T00:11:31.755873+00:00"
-  },
-  {
-    "id": 18661694,
-    "company_display": "Aerospace-Corporation",
-    "title": "2027 Power and Analog Circuit Engineering Undergrad Intern",
-    "location": "El Segundo, CA",
-    "url": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Power-and-Analog-Circuit-Engineering-Undergrad-Intern_R017288",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-25T00:18:14.788346+00:00",
-    "date_discovered": "2026-11-25T00:18:15.547167+00:00"
-  },
-  {
     "id": 18664012,
     "company_display": "AMD",
     "title": "2027 Term 2 Internship - IC Design Exploration",
@@ -273,17 +119,6 @@
     "country": "us",
     "updated_at": "2026-11-25T17:40:00+00:00",
     "date_discovered": "2026-11-25T18:06:08.768251+00:00"
-  },
-  {
-    "id": 18667963,
-    "company_display": "ABB",
-    "title": "Software Intern - Winter 2027",
-    "location": "Dorval, Quebec, Canada",
-    "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-25T00:00:00+00:00",
-    "date_discovered": "2026-11-25T21:49:46.153949+00:00"
   },
   {
     "id": 18670961,
@@ -2924,17 +2759,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-21T07:11:14.675839+00:00"
-  },
-  {
-    "id": 18802732,
-    "company_display": "Teradyne",
-    "title": "Logic Design Intern, Summer 2027 (North Reading, MA)",
-    "location": "North",
-    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Logic-Design-Intern%2C-Summer-2027-%28North-Reading%2C-MA%29-MA/1460298500/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-21T15:12:56.609070+00:00"
   },
   {
     "id": 18803576,
