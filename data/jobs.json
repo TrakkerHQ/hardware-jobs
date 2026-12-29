@@ -1,27 +1,5 @@
 [
   {
-    "id": 18678737,
-    "company_display": "Semtech",
-    "title": "Test Engineer Internship (University Placement Year 2027)",
-    "location": "GBR - Bristol",
-    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-27T12:48:44.704290+00:00",
-    "date_discovered": "2026-11-27T12:48:45.175067+00:00"
-  },
-  {
-    "id": 18678738,
-    "company_display": "Semtech",
-    "title": "Product Engineer Internship (University Placement Year 2027)",
-    "location": "GBR - Bristol",
-    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/GBR---Bristol/Product-Engineer-Internship--University-Placement-Year-2027-_REQ3724",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-27T12:48:44.704938+00:00",
-    "date_discovered": "2026-11-27T12:48:45.218711+00:00"
-  },
-  {
     "id": 18689230,
     "company_display": "Intel",
     "title": "Graduate Talent (Firmware Development)",
@@ -2574,17 +2552,6 @@
     "date_discovered": "2026-12-18T21:07:27.052561+00:00"
   },
   {
-    "id": 18795129,
-    "company_display": "Formfactor",
-    "title": "Semiconductor Engineering Intern",
-    "location": "Farmers Branch, TX",
-    "url": "https://formfactor.wd1.myworkdayjobs.com/en-US/FFI-Careers/job/Farmers-Branch-TX/Semiconductor-Engineering-Intern_JR101654",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-18T23:47:19.769179+00:00",
-    "date_discovered": "2026-12-18T23:47:20.145047+00:00"
-  },
-  {
     "id": 18799771,
     "company_display": "Synopsys",
     "title": "ASIC Digital Design Internship",
@@ -2640,17 +2607,6 @@
     "date_discovered": "2026-12-21T18:10:49.098133+00:00"
   },
   {
-    "id": 18803648,
-    "company_display": "Teradyne",
-    "title": "Hardware Engineer Intern (Teradyne Costa Rica)",
-    "location": "Alajuela",
-    "url": "https://jobs.teradyne.com/Teradyne/job/Alajuela-Hardware-Engineer-Intern-%28Teradyne-Costa-Rica%29/1456057600/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-21T18:11:46.753834+00:00"
-  },
-  {
     "id": 18803805,
     "company_display": "IBM",
     "title": "Entry level Hardware Developer - Austin, TX - 2027",
@@ -2660,17 +2616,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-21T18:41:07.643078+00:00"
-  },
-  {
-    "id": 18805121,
-    "company_display": "Ametek",
-    "title": "Intern- Integrated Production Services Design",
-    "location": "Pasadena, CA",
-    "url": "https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-21T23:11:42.997109+00:00"
   },
   {
     "id": 18805209,
@@ -2904,17 +2849,6 @@
     "date_discovered": "2026-12-23T04:03:10.632918+00:00"
   },
   {
-    "id": 18813100,
-    "company_display": "Teradyne",
-    "title": "Hardware Engineer Intern (IST, Philippines:Cebu)",
-    "location": "Lapu-Lapu City",
-    "url": "https://jobs.teradyne.com/Teradyne/job/Lapu-Lapu-City-Hardware-Engineer-Intern-%28IST%2C-PhilippinesCebu%29/1460925200/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-23T10:08:03.501321+00:00"
-  },
-  {
     "id": 18813199,
     "company_display": "Lockheed Martin",
     "title": "FPGA Design or Verification Intern - Graduate Student",
@@ -2924,17 +2858,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-23T10:17:10.970253+00:00"
-  },
-  {
-    "id": 18813335,
-    "company_display": "Ericsson",
-    "title": "Intern-FU developer",
-    "location": "Beijing, China",
-    "url": "https://ericsson.eightfold.ai/careers/job/563121777895401",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-23T11:19:01.475104+00:00"
   },
   {
     "id": 18814592,
@@ -3012,5 +2935,49 @@
     "country": "us",
     "updated_at": "2026-12-24T00:00:00+00:00",
     "date_discovered": "2026-12-24T06:07:05.143993+00:00"
+  },
+  {
+    "id": 18833641,
+    "company_display": "Intel",
+    "title": "Graduate Talent (Systems and Hardware Enabling Engineer)",
+    "location": "Malaysia, Penang",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Graduate-Talent--Systems-and-Hardware-Enabling-Engineer-_JR0290290",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-28T04:10:00.294122+00:00",
+    "date_discovered": "2026-12-28T04:10:15.569570+00:00"
+  },
+  {
+    "id": 18834514,
+    "company_display": "Intel",
+    "title": "Graduate Talent (Product Development Engineer)",
+    "location": "Malaysia, Penang",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Graduate-Talent--Product-Development-Engineer-_JR0290359-1",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-28T10:10:05.511089+00:00",
+    "date_discovered": "2026-12-28T10:10:19.535198+00:00"
+  },
+  {
+    "id": 18835037,
+    "company_display": "Nokia",
+    "title": "Industrial Design Trainee",
+    "location": "Finland",
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41154",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-28T00:00:00+00:00",
+    "date_discovered": "2026-12-28T13:10:08.122692+00:00"
+  },
+  {
+    "id": 18837984,
+    "company_display": "Ametek",
+    "title": "Intern- Integrated Production Services Design",
+    "location": "Pasadena, CA",
+    "url": "https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1461499500/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-28T22:42:40.691178+00:00"
   }
 ]
