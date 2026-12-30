@@ -2552,17 +2552,6 @@
     "date_discovered": "2026-12-18T21:07:27.052561+00:00"
   },
   {
-    "id": 18799771,
-    "company_display": "Synopsys",
-    "title": "ASIC Digital Design Internship",
-    "location": "Yerevan, Armenia",
-    "url": "https://synopsys.avature.net/careers/JobDetail/ASIC-Digital-Design-Internship-19974/19974?businessTitle=ASIC+Digital+Design+Internship",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-20T17:39:50.345058+00:00"
-  },
-  {
     "id": 18801298,
     "company_display": "Infineon",
     "title": "Power Software Development Intern",
@@ -2979,5 +2968,82 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-28T22:42:40.691178+00:00"
+  },
+  {
+    "id": 18840299,
+    "company_display": "Eaton",
+    "title": "Associate Firmware Engineer-CSB/HMI",
+    "location": "Xian, Shaanxi, CHN",
+    "url": "https://eaton.eightfold.ai/careers/job/687241168842",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T09:15:50.339471+00:00"
+  },
+  {
+    "id": 18841788,
+    "company_display": "NVIDIA",
+    "title": "ASIC Design Intern - 2027",
+    "location": "Taiwan Taipei",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Design-Intern---2027_JR2032228",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T16:38:35.623498+00:00",
+    "date_discovered": "2026-12-29T16:41:26.129742+00:00"
+  },
+  {
+    "id": 18841789,
+    "company_display": "NVIDIA",
+    "title": "ASIC Verification Engineer (RDSS Intern)",
+    "location": "Taiwan Taipei",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Engineer--RDSS-Intern-_JR2032227",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T16:38:35.681525+00:00",
+    "date_discovered": "2026-12-29T16:41:26.148730+00:00"
+  },
+  {
+    "id": 18843589,
+    "company_display": "NVIDIA",
+    "title": "ASIC Verification Engineer - Hardware (RDSS Intern)",
+    "location": "Taiwan, Taipei; Taiwan, Hsinchu",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Engineer---Hardware--RDSS-Intern-_JR2032229-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T23:41:21.196855+00:00",
+    "date_discovered": "2026-12-29T23:41:22.561019+00:00"
+  },
+  {
+    "id": 18843590,
+    "company_display": "NVIDIA",
+    "title": "SOC Design Team Methodology Engineer (RDSS Intern)",
+    "location": "Taiwan, Hsinchu; Taiwan, Taipei",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/SOC-Design-Team-Methodology-Engineer--RDSS-Intern-_JR2032225",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T23:41:21.199689+00:00",
+    "date_discovered": "2026-12-29T23:41:22.638631+00:00"
+  },
+  {
+    "id": 18843857,
+    "company_display": "NVIDIA",
+    "title": "ASIC Verification Intern - 2027",
+    "location": "Taiwan, Taipei; Taiwan, Hsinchu",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Intern---2027_JR2032226-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-30T00:41:20.311702+00:00",
+    "date_discovered": "2026-12-30T00:41:22.376763+00:00"
+  },
+  {
+    "id": 18843858,
+    "company_display": "NVIDIA",
+    "title": "SOC Design Team Methodology Intern - 2027",
+    "location": "Taiwan, Hsinchu; Taiwan, Taipei",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/SOC-Design-Team-Methodology-Intern---2027_JR2032224",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-30T00:41:20.416380+00:00",
+    "date_discovered": "2026-12-30T00:41:22.410631+00:00"
   }
 ]
