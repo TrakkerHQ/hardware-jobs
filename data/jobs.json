@@ -55,17 +55,6 @@
     "date_discovered": "2026-11-30T19:14:46.747367+00:00"
   },
   {
-    "id": 18693920,
-    "company_display": "Lattice-Semiconductor",
-    "title": "Intern - Product Engineering",
-    "location": "Hillsboro, OR",
-    "url": "https://latticesemi.wd5.myworkdayjobs.com/en-US/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103601",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-30T00:00:00+00:00",
-    "date_discovered": "2026-11-30T20:49:31.225159+00:00"
-  },
-  {
     "id": 18694444,
     "company_display": "Micron",
     "title": "Design Engineer - HBM Layout INTERN",
@@ -2695,17 +2684,6 @@
     "date_discovered": "2026-12-22T18:06:29.865823+00:00"
   },
   {
-    "id": 18809651,
-    "company_display": "L3Harris",
-    "title": "Associate, Integration & Test Engineer",
-    "location": "Palm Bay, Brevard, FL",
-    "url": "https://careers.l3harris.com/en/job/palm-bay/associate-integration-and-test-engineer/4832/104936757760",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-22T19:40:24.615213+00:00"
-  },
-  {
     "id": 18811560,
     "company_display": "Tesla",
     "title": "AI Hardware Physical Design Engineer Intern - AI Hardware",
@@ -2847,17 +2825,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-23T10:17:10.970253+00:00"
-  },
-  {
-    "id": 18814592,
-    "company_display": "Booz Allen Hamilton",
-    "title": "Hardware Test Engineer Intern",
-    "location": "Rome, NY",
-    "url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-23T16:10:26.421295+00:00",
-    "date_discovered": "2026-12-23T16:11:58.578531+00:00"
   },
   {
     "id": 18814909,
@@ -3045,5 +3012,346 @@
     "country": "international",
     "updated_at": "2026-12-30T00:41:20.416380+00:00",
     "date_discovered": "2026-12-30T00:41:22.410631+00:00"
+  },
+  {
+    "id": 18844590,
+    "company_display": "Micron",
+    "title": "Intern, Test Engineering",
+    "location": "MSB, Singapore",
+    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/MSB-Singapore/Intern--Test-Engineering_JR120783",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-30T03:07:09.348436+00:00",
+    "date_discovered": "2026-12-30T03:10:41.106013+00:00"
+  },
+  {
+    "id": 18844655,
+    "company_display": "Nxp",
+    "title": "2027 Campus - Field Application Engineer - Interface & RF",
+    "location": "Shanghai (JingAn); Beijing",
+    "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Shanghai-JingAn/XMLNAME-2027-Campus---Field-Application-Engineer---Power-and-Communication_R-10067987",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-29T03:12:59.962625+00:00",
+    "date_discovered": "2026-12-30T03:13:52.372223+00:00"
+  },
+  {
+    "id": 18844657,
+    "company_display": "Nxp",
+    "title": "Internship: Silicon Validation / Automation Engineer (F/M)",
+    "location": "Sophia-Antipolis (Valbonne)",
+    "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Sophia-Antipolis-Valbonne/Internship--Silicon-Validation---Automation-Engineer--F-M-_R-10068700",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-19T03:13:04.002177+00:00",
+    "date_discovered": "2026-12-30T03:13:52.413364+00:00"
+  },
+  {
+    "id": 18844658,
+    "company_display": "Nxp",
+    "title": "Internship: NFC/RFID tag IC validation using AI (f/m/d))",
+    "location": "Gratkorn",
+    "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Gratkorn/Internship--NFC-RFID-tag-IC-validation-using-AI--f-m-d--_R-10068155",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-19T03:13:04.059550+00:00",
+    "date_discovered": "2026-12-30T03:13:52.435183+00:00"
+  },
+  {
+    "id": 18844665,
+    "company_display": "Nxp",
+    "title": "Internship: Analog Technical Student F/M",
+    "location": "Catania",
+    "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Catania/Technical-Student_R-10064638",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-02T03:13:11.944718+00:00",
+    "date_discovered": "2026-12-30T03:13:52.704073+00:00"
+  },
+  {
+    "id": 18844673,
+    "company_display": "Nxp",
+    "title": "Internship - Electromagnetic Modelling and Analog/RF Circuit Design for Galvanically Isolated Communication",
+    "location": "Milan",
+    "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Milan/Internship---Electromagnetic-Modelling-and-Analog-RF-Circuit-Design-for-Galvanically-Isolated-Communication_R-10067714",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T03:13:26.646978+00:00",
+    "date_discovered": "2026-12-30T03:13:53.023510+00:00"
+  },
+  {
+    "id": 18845031,
+    "company_display": "Caterpillarinc",
+    "title": "Electronic Control Systems Engineering Graduate",
+    "location": "Peterborough, Cambridgeshire, United Kingdom",
+    "url": "https://careers.caterpillar.com/en/jobs/r0000402783/electronic-control-systems-engineering-graduate/",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-23T08:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:37.447406+00:00"
+  },
+  {
+    "id": 18845037,
+    "company_display": "Caterpillarinc",
+    "title": "Electrical & Electronic Control Systems Engineering - 12 Month Industrial Placement Scheme",
+    "location": "Peterborough, Cambridgeshire, United Kingdom",
+    "url": "https://careers.caterpillar.com/en/jobs/r0000395228/electrical-electronic-control-systems-engineering-12-month-industrial-placement-scheme/",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-17T08:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:37.938423+00:00"
+  },
+  {
+    "id": 18845096,
+    "company_display": "Astera Labs",
+    "title": "Layout Engineer Intern",
+    "location": "Singapore",
+    "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4767403005",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-30T03:36:30+00:00",
+    "date_discovered": "2026-12-30T03:43:52.259953+00:00"
+  },
+  {
+    "id": 18845152,
+    "company_display": "Astera Labs",
+    "title": "Analog/Mixed Signal Design Engineer (Intern)",
+    "location": "Singapore",
+    "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4767404005",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-30T04:32:08+00:00",
+    "date_discovered": "2026-12-30T05:01:32.101633+00:00"
+  },
+  {
+    "id": 18845153,
+    "company_display": "Astera Labs",
+    "title": "Physical Design AMS Engineer (Intern)",
+    "location": "Singapore",
+    "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4767405005",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-30T04:39:03+00:00",
+    "date_discovered": "2026-12-30T05:01:32.153423+00:00"
+  },
+  {
+    "id": 18845159,
+    "company_display": "STMicroelectronics",
+    "title": "Internship (6-7 month) \u2013 Hardware deployment, verification & security of ML/AI models",
+    "location": "Edinburgh, United Kingdom",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173843234",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.675088+00:00"
+  },
+  {
+    "id": 18845160,
+    "company_display": "STMicroelectronics",
+    "title": "Internship: Analog Design Engineer",
+    "location": "Pisa, Italy",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173565547",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.680285+00:00"
+  },
+  {
+    "id": 18845163,
+    "company_display": "STMicroelectronics",
+    "title": "Internship - Product & Test Engineer",
+    "location": "Catania, Italy",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173797913",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.694809+00:00"
+  },
+  {
+    "id": 18845164,
+    "company_display": "STMicroelectronics",
+    "title": "PFE Internship 2027 - AI-Powered STM32 Characterization and Test Automation",
+    "location": "Tunis, Tunisia",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173722819",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.699056+00:00"
+  },
+  {
+    "id": 18845165,
+    "company_display": "STMicroelectronics",
+    "title": "Internship - MEMS Design",
+    "location": "Cornaredo, Italy",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173591382",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.704645+00:00"
+  },
+  {
+    "id": 18845170,
+    "company_display": "STMicroelectronics",
+    "title": "Internship - SW Application Engineer",
+    "location": "Catania, Italy",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173847867",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.728273+00:00"
+  },
+  {
+    "id": 18845174,
+    "company_display": "STMicroelectronics",
+    "title": "MCU Hardware Intern (Cadence assistant)",
+    "location": "Shanghai, China",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173712906",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.748270+00:00"
+  },
+  {
+    "id": 18845177,
+    "company_display": "STMicroelectronics",
+    "title": "ASIC Design Verification Intern",
+    "location": "Coppell, USA",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173661821",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.763877+00:00"
+  },
+  {
+    "id": 18845178,
+    "company_display": "STMicroelectronics",
+    "title": "Preamp Validation Engineer Intern",
+    "location": "Santa Clara, USA",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173423923",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.768992+00:00"
+  },
+  {
+    "id": 18845181,
+    "company_display": "STMicroelectronics",
+    "title": "Embedded Software Sensor Algorithm Intern",
+    "location": "Santa Clara, USA",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173607734",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.783029+00:00"
+  },
+  {
+    "id": 18845183,
+    "company_display": "STMicroelectronics",
+    "title": "Embedded Software Development Intern \u2013 Audio DSP Platform [Carmel, Indiana ONLY]",
+    "location": "Kokomo, USA",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.794910+00:00"
+  },
+  {
+    "id": 18845184,
+    "company_display": "STMicroelectronics",
+    "title": "Software Algorithm Embedded Intern",
+    "location": "Santa Clara, USA",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723239",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.802880+00:00"
+  },
+  {
+    "id": 18845185,
+    "company_display": "STMicroelectronics",
+    "title": "Hardware and Software Design Intern",
+    "location": "Santa Clara, USA",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723228",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.807715+00:00"
+  },
+  {
+    "id": 18845186,
+    "company_display": "STMicroelectronics",
+    "title": "Field Application Engineering Intern [Fingertip]",
+    "location": "Seoul, Korea, Republic of",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173839494",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.811556+00:00"
+  },
+  {
+    "id": 18845190,
+    "company_display": "STMicroelectronics",
+    "title": "PFE Internship 2027- AI-Based Feature Modeling for Flash/NVM IPs",
+    "location": "Tunis, Tunisia",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738093",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.830630+00:00"
+  },
+  {
+    "id": 18845192,
+    "company_display": "STMicroelectronics",
+    "title": "PFE Internship 2027 - Onboard AI-Driven Runtime Clock Anomaly Detection",
+    "location": "Tunis, Tunisia",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738112",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.841040+00:00"
+  },
+  {
+    "id": 18845193,
+    "company_display": "STMicroelectronics",
+    "title": "PFE Internship 2027 - AI-Driven Debug Agent for Cross-Domain Root Cause Analysis in STM32 FPGA Validation",
+    "location": "Tunis, Tunisia",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738126",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.845655+00:00"
+  },
+  {
+    "id": 18845194,
+    "company_display": "STMicroelectronics",
+    "title": "PFE Internship 2027- STM32 Cube Configuration and code generation test automation using AI",
+    "location": "Tunis, Tunisia",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738114",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.849467+00:00"
+  },
+  {
+    "id": 18845195,
+    "company_display": "STMicroelectronics",
+    "title": "PFE Internship 2027-Local LLM Assistant for Embedded Software",
+    "location": "Tunis, Tunisia",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738116",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.853376+00:00"
+  },
+  {
+    "id": 18845504,
+    "company_display": "Teradyne",
+    "title": "Design and Verification Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
+    "location": "North",
+    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461920800/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T19:42:20.410837+00:00"
   }
 ]
