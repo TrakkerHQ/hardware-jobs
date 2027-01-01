@@ -1,137 +1,5 @@
 [
   {
-    "id": 18689230,
-    "company_display": "Intel",
-    "title": "Graduate Talent (Firmware Development)",
-    "location": "Malaysia, Penang",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Malaysia-Penang/Graduate-Talent--Firmware-Development-_JR0288970",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-30T04:09:33.692504+00:00",
-    "date_discovered": "2026-11-30T04:09:57.208400+00:00"
-  },
-  {
-    "id": 18689974,
-    "company_display": "Hpe",
-    "title": "R&D Engineering Graduate (System Verification)",
-    "location": "Singapore, Central Singapore",
-    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Singapore-Central-Singapore-Singapore/R-D-Engineering-Graduate--System-Verification-_1213617-1",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-30T08:02:26.729835+00:00",
-    "date_discovered": "2026-11-30T08:08:32.901059+00:00"
-  },
-  {
-    "id": 18690666,
-    "company_display": "Analog Devices",
-    "title": "RF & Embedded Software Intern",
-    "location": "Germany, Munich, Otl-Aicher-Strasse",
-    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-30T12:11:17.363944+00:00",
-    "date_discovered": "2026-11-30T12:11:29.198015+00:00"
-  },
-  {
-    "id": 18692755,
-    "company_display": "Trimble",
-    "title": "Firmware Engineering Intern",
-    "location": "US - OH, Dayton",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-30T17:49:23.416724+00:00",
-    "date_discovered": "2026-11-30T17:49:24.344088+00:00"
-  },
-  {
-    "id": 18693260,
-    "company_display": "Raytheon",
-    "title": "Digital Electronics Engineer I - Onsite",
-    "location": "US-MA-TEWKSBURY-TB4 ~ 836 North St ~ INNOVATION BLDG",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB4--836-North-St--INNOVATION-BLDG/Digital-Electronics-Engineer-I---Onsite_01890401",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-30T19:08:41.284565+00:00",
-    "date_discovered": "2026-11-30T19:14:46.747367+00:00"
-  },
-  {
-    "id": 18694444,
-    "company_display": "Micron",
-    "title": "Design Engineer - HBM Layout INTERN",
-    "location": "Jalisco, Mexico",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Jalisco-Mexico/Design-Engineer---HBM-Layout-INTERN_JR113527",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-30T22:37:12.286292+00:00",
-    "date_discovered": "2026-11-30T22:40:20.945366+00:00"
-  },
-  {
-    "id": 18694445,
-    "company_display": "Micron",
-    "title": "Engineer Intern - HBM Verification",
-    "location": "Jalisco, Mexico",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Jalisco-Mexico/Engineer-Intern---HBM-Verification_JR116426",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-30T22:37:12.345620+00:00",
-    "date_discovered": "2026-11-30T22:40:20.964396+00:00"
-  },
-  {
-    "id": 18694479,
-    "company_display": "NVIDIA",
-    "title": "Hardware Applications Engineering Intern, Physical AI \u2013 Summer 2027",
-    "location": "USA, CA, Santa Clara",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-30T22:39:13.912890+00:00",
-    "date_discovered": "2026-11-30T22:42:14.020956+00:00"
-  },
-  {
-    "id": 18694814,
-    "company_display": "Nucor",
-    "title": "NSMEM Level 1 Automation & Controls Engineering Intern- Summer 2027",
-    "location": "Memphis, TN",
-    "url": "https://jobs.nucor.com/job/Memphis-NSMEM-Level-1-Automation-&-Controls-Engineering-Intern-Summer-2027-TN-38109/1454610000/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-30T23:41:44.274572+00:00"
-  },
-  {
-    "id": 18694947,
-    "company_display": "Micron",
-    "title": "Intern - Advanced Packaging Technology Development Process Integration",
-    "location": "Fab 10A, Singapore",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-01T00:07:00.339161+00:00",
-    "date_discovered": "2026-12-01T00:11:37.283847+00:00"
-  },
-  {
-    "id": 18695806,
-    "company_display": "Logitech",
-    "title": "Intern, Edge Machine Learning & Embedded Software Intern",
-    "location": "Suzhou, China",
-    "url": "https://logitech.wd5.myworkdayjobs.com/en-US/Logitech/job/Suzhou-China/Intern--Edge-Machine-Learning---Embedded-Software-Intern_148867",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-01T02:19:21.152278+00:00",
-    "date_discovered": "2026-12-01T02:19:21.776531+00:00"
-  },
-  {
-    "id": 18695807,
-    "company_display": "Logitech",
-    "title": "RF Engineer Intern",
-    "location": "Suzhou, China",
-    "url": "https://logitech.wd5.myworkdayjobs.com/en-US/Logitech/job/Suzhou-China/RF-Engineer-Intern_148871",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-01T02:19:21.152552+00:00",
-    "date_discovered": "2026-12-01T02:19:21.788063+00:00"
-  },
-  {
     "id": 18696166,
     "company_display": "NVIDIA",
     "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)",
@@ -2552,28 +2420,6 @@
     "date_discovered": "2026-12-21T07:11:14.675839+00:00"
   },
   {
-    "id": 18803576,
-    "company_display": "Baxter",
-    "title": "Intern - Embedded Software - R&D",
-    "location": "Raleigh, North Carolina",
-    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-21T17:45:58.304372+00:00",
-    "date_discovered": "2026-12-21T17:46:00.102840+00:00"
-  },
-  {
-    "id": 18803577,
-    "company_display": "Baxter",
-    "title": "Intern - R&D - Embedded Software",
-    "location": "Round Lake, Illinois",
-    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-21T17:45:58.304832+00:00",
-    "date_discovered": "2026-12-21T17:46:00.207986+00:00"
-  },
-  {
     "id": 18803612,
     "company_display": "IBM",
     "title": "Entry Level Hardware Developer 2027 -Poughkeepsie, NY",
@@ -2638,17 +2484,6 @@
     "country": "international",
     "updated_at": "2026-12-22T12:58:15.816000+00:00",
     "date_discovered": "2026-12-22T13:06:29.334458+00:00"
-  },
-  {
-    "id": 18808791,
-    "company_display": "Eaton",
-    "title": "Electronics Hardware Engineer Intern",
-    "location": "Moon Township, Pennsylvania, USA",
-    "url": "https://eaton.eightfold.ai/careers/job/687240985494",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-22T16:22:44.272642+00:00"
   },
   {
     "id": 18808894,
@@ -3344,14 +3179,179 @@
     "date_discovered": "2026-12-30T05:14:35.853376+00:00"
   },
   {
-    "id": 18845504,
-    "company_display": "Teradyne",
-    "title": "Design and Verification Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
-    "location": "North",
-    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461920800/",
+    "id": 18845678,
+    "company_display": "Boston-Scientific",
+    "title": "Quality Design Assurance Engineer Intern",
+    "location": "United States | N/A",
+    "url": "https://bostonscientific.eightfold.ai/careers/job/563602814257339",
     "skill_level": "intern",
     "country": "us",
     "updated_at": null,
-    "date_discovered": "2026-12-30T19:42:20.410837+00:00"
+    "date_discovered": "2026-12-31T07:13:05.024800+00:00"
+  },
+  {
+    "id": 18845775,
+    "company_display": "Marvell",
+    "title": "Analog Design Intern",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Analog-Design-Intern_2604469",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.194801+00:00",
+    "date_discovered": "2026-12-31T17:16:25.592385+00:00"
+  },
+  {
+    "id": 18845776,
+    "company_display": "Marvell",
+    "title": "Analog Design Intern",
+    "location": "VN - Da Nang",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/VN---Da-Nang/Analog-Design-Intern_2604583",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.194849+00:00",
+    "date_discovered": "2026-12-31T17:16:25.599009+00:00"
+  },
+  {
+    "id": 18845777,
+    "company_display": "Marvell",
+    "title": "Analog IC Design Intern (COMPHY)",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Analog-IC-Design-Intern--COMPHY-_2604585",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.195056+00:00",
+    "date_discovered": "2026-12-31T17:16:25.605973+00:00"
+  },
+  {
+    "id": 18845778,
+    "company_display": "Marvell",
+    "title": "Analog Layout Intern",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Analog-Layout-Intern_2604468",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.195199+00:00",
+    "date_discovered": "2026-12-31T17:16:25.611827+00:00"
+  },
+  {
+    "id": 18845779,
+    "company_display": "Marvell",
+    "title": "Analog Layout Intern",
+    "location": "VN - Da Nang",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/VN---Da-Nang/Analog-Layout-Intern_2604594",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.195247+00:00",
+    "date_discovered": "2026-12-31T17:16:25.617980+00:00"
+  },
+  {
+    "id": 18845780,
+    "company_display": "Marvell",
+    "title": "Design For Test Intern",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Design-For-Test-Intern_2604609",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.195410+00:00",
+    "date_discovered": "2026-12-31T17:16:25.623424+00:00"
+  },
+  {
+    "id": 18845781,
+    "company_display": "Marvell",
+    "title": "Design Verification Intern (Connectivity)",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Design-Verification-Intern--Connectivity-_2604501",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.195612+00:00",
+    "date_discovered": "2026-12-31T17:16:25.628670+00:00"
+  },
+  {
+    "id": 18845782,
+    "company_display": "Marvell",
+    "title": "Design Verification Intern",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Design-Verification-Intern_2604917",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.195752+00:00",
+    "date_discovered": "2026-12-31T17:16:25.633992+00:00"
+  },
+  {
+    "id": 18845783,
+    "company_display": "Marvell",
+    "title": "Digital IC Design Intern (Connectivity)",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Digital-IC-Design-Intern--Connectivity-_2604500",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.195971+00:00",
+    "date_discovered": "2026-12-31T17:16:25.638777+00:00"
+  },
+  {
+    "id": 18845784,
+    "company_display": "Marvell",
+    "title": "Hardware Design Intern",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Hardware-Design-Intern_2604578",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.196245+00:00",
+    "date_discovered": "2026-12-31T17:16:25.644075+00:00"
+  },
+  {
+    "id": 18845785,
+    "company_display": "Marvell",
+    "title": "Hardware Validation Intern",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Hardware-Validation-Intern_2604502",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.196392+00:00",
+    "date_discovered": "2026-12-31T17:16:25.647504+00:00"
+  },
+  {
+    "id": 18845786,
+    "company_display": "Marvell",
+    "title": "Physical Design Intern",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Physical-Design-Intern_2604563",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.196528+00:00",
+    "date_discovered": "2026-12-31T17:16:25.650585+00:00"
+  },
+  {
+    "id": 18845788,
+    "company_display": "Marvell",
+    "title": "Software/Firmware Intern",
+    "location": "Ho Chi Minh",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Ho-Chi-Minh/Software-Firmware-Intern_2604634",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-31T17:16:24.196839+00:00",
+    "date_discovered": "2026-12-31T17:16:25.657224+00:00"
+  },
+  {
+    "id": 18845836,
+    "company_display": "Amazon",
+    "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+    "location": "Seattle, Washington, USA",
+    "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-31T19:17:47.301748+00:00"
+  },
+  {
+    "id": 18845847,
+    "company_display": "Bostondynamics",
+    "title": "Systems Test Engineer Co-Op",
+    "location": "Waltham Office (POST)",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-31T00:00:00+00:00",
+    "date_discovered": "2026-12-31T20:17:04.074926+00:00"
   }
 ]
